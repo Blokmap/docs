@@ -1,3 +1,69 @@
 .vp-doc img {
     border-radius: 8px;
 }
+
+.vp-doc .footnotes-sep {
+    margin-top: 48px;
+}
+
+.vp-doc .footnotes {
+    font-size: 14px;
+    color: var(--vp-c-text-2);
+}
+
+.vp-doc .footnotes-list {
+    padding-left: 20px;
+}
+
+.vp-doc .footnote-ref a,
+.vp-doc .footnote-backref {
+    text-decoration: none;
+}
+
+/* Images on consecutive lines (same paragraph) are shown side by side. */
+.vp-doc p:has(> img + img) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.vp-doc p:has(> img + img) > img {
+    flex: 1 1 240px;
+    min-width: 0;
+    height: auto;
+}
+
+/* Captioned images: wrap <figure>s in <div class="figures"> to show them side by side. */
+.vp-doc .figures {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 16px;
+    margin: 16px 0;
+}
+
+.vp-doc .figures > figure {
+    flex: 1 1 240px;
+    min-width: 0;
+}
+
+.vp-doc figure {
+    margin: 0;
+}
+
+/* Figures placed under a list item get room above and below. */
+.vp-doc li > figure {
+    margin: 12px 0 24px;
+}
+
+.vp-doc figure p {
+    margin: 0;
+}
+
+.vp-doc figcaption {
+    margin-top: 8px;
+    font-size: 14px;
+    text-align: center;
+    color: var(--vp-c-text-2);
+}

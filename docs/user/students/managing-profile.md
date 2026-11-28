@@ -20,4 +20,4 @@ Gebruik deze optie wanneer je met Google bent aangemeld maar voor een locatie oo
 
 ## Je aanwezigheid bevestigen
 
-De knop **Open scanner** op je profiel opent de scanner voor een QR-code op de locatie. Lees [Aanwezigheid bevestigen](./checking-in) voor de volledige werkwijze.
+De knop **Open scanner** op je profiel opent de scanner voor een QR-code op de locatie. Lees [Inchecken](./checking-in) voor de volledige werkwijze.

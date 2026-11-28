@@ -1,32 +1,38 @@
-# Studentengids
+# Aan de slag
 
-Met Blokmap vind je een studieplek, bekijk je de openingsuren en reserveer je een plaats waar dat nodig is.
+Op **Blokmap**[^blokmap] vind je als student een overzicht van bloklocaties in jouw buurt.
+Blokmap maakt het ook makkelijk om een studieplek te reserveren om zo een plek te garanderen. 
+
+Blokmap is een initiatief van (ex-)studenten in samenwerking met hogeronderwijsinstellingen en gemeentes over heel Vlaanderen.
+
+<PartnerCarousel />
+
+Op deze website vind je informatie en veelgestelde vragen omtrent het gebruik van het platform. Heb je nog vragen of feedback? Contacteer ons gerust op [contact@blokmap.com](mailto:contact@blokmap.com)!
 
 ## Inloggen
 
-1. Open Blokmap en kies de aanmeldoptie in het menu rechtsboven.
-2. Kies je onderwijsinstelling als je met je instellingsaccount wil aanmelden, of kies een aangeboden provider zoals **Google**.
-3. Rond het aanmelden af bij die provider. Kies steeds hetzelfde account om je bestaande profiel en reservaties terug te vinden.
-4. Open je profiel via je profielfoto rechtsboven.
+Je kan locaties verkennen zonder account. Voor persoonlijke reservaties en check-ins heb je een eigen account nodig.
 
-Je kan locaties verkennen voordat je inlogt. Voor persoonlijke reservaties en check-ins heb je een aangemeld profiel nodig.
+1. Open Blokmap en klik op het profiel-icoontje in het menu rechtsboven.
+
+   ![Navigatiebalk van Blokmap](/assets/navigation-bar.png)
+
+2. Kies je onderwijsinstelling als je met je instellingsaccount wil aanmelden, of kies een aangeboden provider zoals **Google**.
+
+   ![Inlogpagina](/assets/auth-page.png)
+
+3. Rond het aanmelden af bij die provider. Kies steeds hetzelfde account om je bestaande profiel en reservaties terug te vinden.
+
 
 ::: tip Toegang via je onderwijsinstelling
-Een Google-account is niet hetzelfde als een gekoppeld instellingsaccount. Als een locatie toegang beperkt tot een organisatie, controleer dan bij [je profiel](./managing-profile) of de juiste organisatie gekoppeld is.
+Als een locatie toegang beperkt tot een specifieke (onderwijs)instelling, controleer dan bij [je profiel](./managing-profile) of het juiste account gekoppeld is. Vanuit die pagina kan je indien nodig je (onderwijs)instelling koppelen, bijvoorbeeld wanneer je oorspronkelijk een account hebt gemaakt via de Google-login.
 :::
 
-## Je weg vinden
+## Blokmap gebruiken
 
-- **Verkennen** opent de kaart en het locatieoverzicht.
-- **Reservaties** brengt je naar je persoonlijke weekoverzicht.
-- Je **profielfoto** opent je profiel, meldingen en gekoppelde organisaties.
-- **Beheren** is bedoeld voor gebruikers met beheerdersrechten.
-
-Op een kleiner scherm vind je navigatieopties ook in het menu rechtsboven.
-
-## Aan de slag
-
-1. [Zoek een locatie](./finding-locations) met de voorzieningen die je nodig hebt.
+1. [Zoek een bloklocatie](./finding-locations) met de voorzieningen die je nodig hebt.
 2. [Reserveer je plaats](./making-reservations) als de gekozen zone reservaties vereist.
-3. [Bekijk of annuleer je reservaties](./managing-reservations).
-4. [Bevestig je aanwezigheid](./checking-in) als QR-check-in ingeschakeld is.
+3. [Vind je reservaties terug](./making-reservations#reservaties-terugvinden) of wijzig ze.
+4. [Check in](./checking-in) als QR-check-in ingeschakeld is.
+
+[^blokmap]: **B**lok**L**ocaties **O**p **K**aart **M**et **A**anduidende **P**ins.

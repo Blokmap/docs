@@ -20,39 +20,68 @@ export const nl: LocaleSpecificConfig<DefaultTheme.Config> = {
         sidebar: {
             '/user/students/': [
                 {
-                    text: 'Blokmap Profiel',
+                    text: 'Aan de slag',
+                    link: '/user/students/',
                     items: [
-                        { text: 'Overzicht', link: '/user/students/' },
                         { text: 'Inloggen', link: '/user/students/#inloggen' },
+                        { text: 'Je weg vinden', link: '/user/students/#je-weg-vinden' },
+                    ],
+                },
+                {
+                    text: 'Bloklocaties zoeken',
+                    link: '/user/students/finding-locations',
+                    items: [
                         {
-                            text: 'Profiel beheren',
-                            link: '/user/students/managing-profile',
+                            text: 'De kaart gebruiken',
+                            link: '/user/students/finding-locations#de-kaart-gebruiken',
+                        },
+                        {
+                            text: 'Zoeken met filters',
+                            link: '/user/students/finding-locations#zoeken-met-filters',
                         },
                     ],
                 },
                 {
-                    text: 'Locaties',
+                    text: 'Bloklocaties reserveren',
+                    link: '/user/students/making-reservations',
                     items: [
                         {
-                            text: 'Locaties zoeken',
-                            link: '/user/students/finding-locations',
+                            text: 'Zones en zitplaatsen',
+                            link: '/user/students/making-reservations#zones-en-zitplaatsen',
+                        },
+                        {
+                            text: 'Reservatiekalender',
+                            link: '/user/students/making-reservations#reservatiekalender-openen',
+                        },
+                        {
+                            text: 'Reserveren en annuleren',
+                            link: '/user/students/making-reservations#reserveren-en-annuleren',
+                        },
+                        {
+                            text: 'Reservaties terugvinden',
+                            link: '/user/students/making-reservations#reservaties-terugvinden',
+                        },
+                        {
+                            text: 'Reservatiestatus',
+                            link: '/user/students/making-reservations#status-van-een-reservatie',
                         },
                     ],
                 },
                 {
-                    text: 'Reserveren',
+                    text: 'Inchecken',
+                    link: '/user/students/checking-in',
                     items: [
                         {
-                            text: 'Reservaties maken',
-                            link: '/user/students/making-reservations',
+                            text: 'QR-code scannen',
+                            link: '/user/students/checking-in#qr-code-scannen',
                         },
                         {
-                            text: 'Reservaties beheren',
-                            link: '/user/students/managing-reservations',
+                            text: 'Je zitplaats vinden',
+                            link: '/user/students/checking-in#je-zitplaats-vinden',
                         },
                         {
-                            text: 'Reservaties bevestigen',
-                            link: '/user/students/checking-in',
+                            text: 'Als scannen niet lukt',
+                            link: '/user/students/checking-in#als-scannen-niet-lukt',
                         },
                     ],
                 },
