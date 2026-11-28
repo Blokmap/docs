@@ -1,30 +1,28 @@
 # Bloklocaties zoeken
 
-Via de startpagina vind je een interactieve kaart met een lijst van bloklocaties.
-Via de kaart kan je makkelijk zien waar in de buurt bloklocaties te vinden zijn, rond je eigen locatie of in een specifieke gemeente of stad.
+Op de startpagina vind je een interactieve kaart, samen met een lijst van bloklocaties. Zo zie je in één oogopslag waar je in de buurt kan blokken, rond de plek waar je nu bent of in een specifieke gemeente of stad.
 
 ![Kaart en overzicht van bloklocaties](/assets/locations-overview.png)
 
 ## De kaart gebruiken
 
-De kaart toont een overzicht van bloklocaties aan de hand van pins. Het locatieoverzicht onder of naast de kaart bevat meer informatie over de bloklocaties binnen het zichtbare kaartgebied.
+Elke bloklocatie staat als een pin op de kaart. In het locatieoverzicht, onder of naast de kaart, vind je meer informatie over de bloklocaties die op dat moment in beeld zijn.
 
-Verplaats de kaart of pas het zoomniveau aan om andere gebieden te verkennen. Je kan bijvoorbeeld uitzoomen voor een ruimer overzicht van bloklocaties of inzoomen om gerichter te zoeken binnen een kleiner gebied.
+Sleep de kaart of zoom in en uit om andere gebieden te verkennen. Uitzoomen geeft je een ruimer overzicht, inzoomen helpt om gericht te zoeken in een kleiner gebied, bijvoorbeeld rond je campus of kot.
 
-Wanneer meerdere bloklocaties dicht bij elkaar liggen, worden hun pins samengevoegd in een groene cluster. Het getal in de cluster geeft aan hoeveel bloklocaties deze bevat. Je kan op die cluster klikken om verder in te zoomen en de afzonderlijke bloklocaties op de kaart te bekijken.
+Liggen meerdere bloklocaties dicht bij elkaar, dan worden hun pins samengevoegd tot een groene cluster. Het getal in de cluster vertelt je hoeveel bloklocaties erin zitten. Klik op de cluster om in te zoomen en de afzonderlijke locaties te zien.
 
 ![Gegroepeerde locatie-pins](/assets/clustered-markers.png)
 
-Met de locatieknop op de kaart kan je ook je eigen omgeving opzoeken indien gewenst. Je browser zal je om toestemming vragen om je locatie te gebruiken. Je locatie wordt nooit opgeslagen en wordt enkel gebruikt om de kaart te centreren.
+Wil je weten wat er vlak bij jou in de buurt is? Druk dan op de GPS-knop op de kaart. Je browser vraagt eerst toestemming om je locatie te gebruiken. Die locatie wordt enkel gebruikt om de kaart te centreren en wordt nooit opgeslagen.
 
 ## Zoeken met filters
 
-Het kan zijn dat de kaart teveel resultaten geeft en je op zoek bent naar specifieke kenmerken op een bloklocatie.
-In dat geval kan je gebruikmaken van de snelfilters boven het overzicht.
+Zie je door de pins de kaart niet meer, of zoek je iets specifieks, zoals een plek met stopcontacten of eentje met unlimited koffie? Gebruik dan de snelfilters boven het overzicht.
 
 ![Balk met snelfilters](/assets/quick-filter-bar.png)
 
-Hier kan je snel filteren op de meest nuttige kenmerken van een locatie. Via de "Filters"-knop links kan je je zoektocht nog verder uitbreiden met meer specifieke zoektermen via een dialoogvenster.
+Met de snelfilters filter je met één klik op de meest gevraagde kenmerken. Wil je nog gerichter zoeken, dan opent de knop **Filters** links een venster met alle beschikbare filters.
 
 <!-- ![Dialoogvenster met filters](/assets/filter-dialog.png) -->
 
@@ -32,20 +30,22 @@ Hier kan je snel filteren op de meest nuttige kenmerken van een locatie. Via de 
 
 Je kan onder meer filteren op:
 
-- **Reservatie**: geen voorkeur, zonder reservatie of met reservatie. Bijvoorbeeld wanneer je enkel locaties wil zien die zonder reservaties werken, of juist omgekeerd om zekerder te zijn van een plek.
-- **Datum** en **Tijdstip** onder **Wanneer wil je blokken?**.
-- **Voorzieningen** zoals wifi, stopcontacten, stilte of rolstoeltoegankelijkheid.
-- **Organisatie** om locaties van een specifieke (onderwijs)instelling te zoeken.
+- **Reservatie**: kies of je enkel locaties wil zien waar je gewoon kan binnenwandelen, of net locaties waar je vooraf een plek reserveert en dus zeker bent van een stoel.
+- **Datum** en **tijdstip**: onder **Wanneer wil je blokken?** geef je aan wanneer je wil gaan, zodat je enkel locaties ziet die dan open zijn.
+- **Voorzieningen**, zoals wifi, stopcontacten, stilte of rolstoeltoegankelijkheid.
+- **Organisatie**, om enkel locaties van een specifieke (onderwijs)instelling te tonen.
 
 ### Geen resultaten?
 
-Wanneer je filters toepast, worden deze toegepast op de locaties die in beeld zijn op de kaart. Het kan zijn dat er toevallig geen locaties in het zichtbare gebied op de kaart voldoen aan de ingestelde filters. In dat geval helpt het om eens uit te zoomen, zodat een groter gebied meer locaties in beeld kan brengen die wél voldoen aan je ingestelde filters.
+Filters gelden enkel voor de locaties die op dat moment in beeld zijn op de kaart. Krijg je geen resultaten, dan liggen de locaties die aan je filters voldoen misschien net buiten beeld. Zoom wat uit, dan heb je een grotere kans dat er wél iets tussen zit.
 
 ## Locatiedetails bekijken
 
-Je kan via de kaart of het locatie-overzicht een locatie selecteren om naar de detailpagina te gaan.
+Klik op een pin op de kaart of op een locatie in het overzicht om de detailpagina van die locatie te openen.
 
-![alt text](/assets/map-details.png)
-![alt text](/assets/list-details.png)
+![Een locatie openen via de kaart](/assets/map-details.png)
+![Een locatie openen via het overzicht](/assets/list-details.png)
 
-Op deze detailpagina kun je de foto's, beschrijving, voorzieningen, het adres en de openingsuren bekijken van de locatie in kwestie. 
+Op de detailpagina vind je alles wat je moet weten voor je vertrekt: foto's, een beschrijving, de voorzieningen, het adres en de openingsuren. Werkt de locatie met reservaties, dan kan je van hieruit ook meteen [een plek reserveren](./making-reservations#reservatiekalender-openen).
+
+![Locatie detailpagina](/assets/location-page.png)

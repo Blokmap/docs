@@ -1,17 +1,16 @@
 # Bloklocaties reserveren
 
-Sommige bloklocaties werken met reservaties om je meer zekerheid te bieden over een beschikbare studieplek. Dit is vooral gebruikelijk bij grotere locaties met veel bezoekers, zoals bibliotheken van onderwijsinstellingen.
+Sommige bloklocaties werken met reservaties, zodat je zeker bent van een plek als je aankomt. Dat zie je vooral bij grotere en drukbezochte locaties, zoals de bibliotheken van hogescholen en universiteiten, waar je in de blok anders al om 8 uur 's ochtends aan de deur moet staan en moet hopen op een beschikbare plek.
 
 ## Zones en zitplaatsen
 
-Grotere locaties *kunnen* opgesplitst zijn in meerdere **zones**. Indien een locatie met reservaties werkt, maak je een reservatie op zo'n zone. Locaties hebben altijd minstens één zone, in het geval van één zone stelt die gewoon de volledige locatie voor.
+Grotere locaties *kunnen* opgesplitst zijn in meerdere **zones**, bijvoorbeeld per verdieping, per leeszaal of zelfs per tafel. Werkt een locatie met reservaties, dan reserveer je altijd een plek in een bepaalde zone.
 
-Per zone kan de locatie kiezen:
+Per zone bepaalt de locatie zelf:
 
-- **Of je moet reserveren.** In een zone zonder reservaties kan je gewoon langskomen zolang er plaats is.
-- **Of je een vaste zitplaats krijgt.** Bij automatische stoeltoewijzing wijst Blokmap een stoelnummer toe. Anders kies je ter plaatse een vrije stoel binnen de gereserveerde zone.
-- **Of je moet inchecken.** Dan bevestig je je aanwezigheid met een QR-code op de locatie. Lees hier meer over [Inchecken](./checking-in).
-
+- **Of je moet reserveren.** In een zone zonder reservaties kan je gewoon binnenlopen, zolang er nog plaats is.
+- **Of je een vaste zitplaats krijgt.** Bij automatische stoeltoewijzing krijg je van Blokmap een stoelnummer. Zonder stoeltoewijzing kies je ter plaatse zelf een vrije stoel in je gereserveerde zone.
+- **Of je moet inchecken.** In dat geval bevestig je bij aankomst je aanwezigheid door een QR-code te scannen. Hoe dat werkt, lees je bij [Inchecken](./checking-in).
 
 <!-- Indien er meerdere zones zijn, kan je kiezen waar je wilt zitten binnen de locatie. 
 
@@ -35,12 +34,11 @@ Per zone kan de locatie kiezen:
 
 ## Reservatiekalender openen
 
-Op de detailpagina van een locatie vind je de tabel met openingsuren terug. 
-Indien de locatie met reservaties werkt, zie je daar ook een rode knop om de reservatiekalender te openen.
+Op de [detailpagina van een locatie](./finding-locations#locatiedetails-bekijken) vind je de tabel met openingsuren. Daaronder zie je, als de locatie met reservaties werkt, voor welke periode je op dit moment kan reserveren en of je bij aankomst moet [inchecken](./checking-in).
 
 <!-- ![Tabel met openingsuren](/assets/openings-sidebar.png) -->
 
-Onder deze tabel zie je ook voor welke periode je op dat moment kunt reserveren, en hoe je bij aankomst kunt inchecken (zie [Inchecken](./checking-in)). Via de rode knop open je de reservatiekalender om tijdsloten te reserveren. 
+Klik op de rode knop om de reservatiekalender te openen. Daar zie je per dag welke tijdsblokken je kan reserveren.
 
 ![Reservatiekalender](/assets/reservation-calendar.png)
 
@@ -48,52 +46,57 @@ Onder deze tabel zie je ook voor welke periode je op dat moment kunt reserveren,
 
 ### Een zone kiezen
 
-Indien de locatie is opgedeeld in meerdere zones, kan je links onderaan de kalender de huidige geselecteerde zone waarvoor je een reservatie maakt zien. Indien ingesteld op de locatie, kan je ook het grondplan bekijken met alle zones binnen de locatie.
+Is de locatie opgedeeld in meerdere zones, dan zie je linksonder in de kalender voor welke zone je op dat moment reserveert. Heeft de locatie een grondplan toegevoegd, dan kan je dat daar ook openen om te zien waar elke zone ligt.
 
 ![Acties op de reservatiekalender](/assets/reservation-calendar-actions.png)
 
-Je kan van zone veranderen via de pijltjes naast de geselecteerde zone, of na het klikken op een zone op het grondplan.
+Je wisselt van zone met de pijltjes naast de geselecteerde zone, of door op het grondplan op een zone te klikken.
 
-### Reservaties beheren op de zone
+### Tijdsblokken reserveren of annuleren
 
-Via de kalender kan je in één keer meerdere openingsblokken **reserveren** en **annuleren**. Klik op een openingsblok, of op het vuilbak-icoontje op een bestaande reservatie, om je reservaties te beheren. **Vergeet niet om na elke aanpassing op de rode  "Bevestigen" knop te klikken, zodat je wijzigingen zeker doorkomen**.
+In de kalender kan je in één keer meerdere tijdsblokken **reserveren** en **annuleren**. Klik op een vrij tijdsblok om het te reserveren, of op het vuilbakicoontje bij een bestaande reservatie om die te annuleren.
+
+::: warning Vergeet niet te bevestigen!
+Je wijzigingen worden pas opgeslagen wanneer je op de rode knop **Bevestigen** klikt. Sluit je de kalender zonder te bevestigen, dan heb je dus nog niets gereserveerd (of geannuleerd).
+:::
 
 ![Reservaties beheren](/assets/reservation-builder.png)
 
-Na het bevestigen, zie je een overzicht van de gemaakte en/of verwijderde reservaties.
+Na het bevestigen krijg je een overzicht van alle reservaties die je net gemaakt of geannuleerd hebt. Werkt de locatie met [check-in](./checking-in), dan vind je daar ook een knop met uitleg over hoe inchecken op deze specifieke locatie verloopt.
 
 ![Reservatie-overzicht](/assets/reservation-overview.png)
 
-In dit overzicht vind je een samenvatte van de gemaakte en verwijderde reservaties uit de vorige stap. Indien de locatie met [check-in](./checking-in.md) werkt, zie je daar ook een knop met meer informatie over het check-in proces specifiek aan de locatie.
+### Kan je toch niet komen?
 
+Annuleer je reservatie dan zo snel mogelijk via de kalender of via [je reservaties](#reservaties-terugvinden). Zo komt je plek vrij voor een medestudent die nog naarstig op zoek is. Sommige locaties kunnen je bovendien (tijdelijk) blokkeren voor nieuwe reservaties als je regelmatig niet komt opdagen of te laat bent.
 
 ## Reservaties terugvinden
 
-De makkelijkste manier om je reservaties terug te vinden, is via je profiel. Klik op het profiel-icoontje rechtsboven in de navigatiebalk, of "Mijn Reservaties" in het navigatiemenu.
+Je reservaties vind je het makkelijkst terug via je profiel. Klik op het profielicoontje rechtsboven in de navigatiebalk, of kies **Mijn Reservaties** in het navigatiemenu.
 
 ![Reservatie-overzicht](/assets/profile-reservations.png)
 
-In dit overzicht kan je per week zien waar je hebt gereserveerd. Klik op een reservatie om het reservatie-overzicht te openen zoals ook getoond na het aanmaken van de reservatie zelf.
+Hier zie je per week waar en wanneer je gereserveerd hebt. Klik op een reservatie om de details te openen. Dat is hetzelfde overzicht dat je te zien kreeg net nadat je de reservatie maakte.
 
 ![Reservatie-overzicht](/assets/post-reservation-overview.png)
 
-Hier zie je opnieuw alle relevante info over de reservatie:
+In dat overzicht vind je alle info over je reservatie:
 
-- Op welke locatie en zone de reservatie geldt
-- De start- en eindtijd van de reservatie
-- De status van de reservatie
-- Eventuele check-in instructies
+- de locatie en zone waarvoor de reservatie geldt;
+- de start- en eindtijd;
+- de [status](#status-van-een-reservatie) van de reservatie;
+- eventuele instructies om in te checken.
 
 ## Status van een reservatie
 
-Een reservatie kan meerdere statussen hebben:
+Elke reservatie heeft een status, zodat je altijd weet waar je aan toe bent:
 
-- **Gereserveerd**: de reservatie is gemaakt en automatisch goedgekeurd.
-- **Geweigerd**: het tijdsblok was volzet op het moment dat de reservatie werd gemaakt. Dit kan gebeuren wanneer je een reservatie maakt op het moment waarop iemand je net voor was en het tijdsblok daardoor onbeschikbaar werd.
+- **Gereserveerd**: alles in orde, je plek is vastgelegd.
+- **Geweigerd**: het tijdsblok was al volzet toen je reservatie verwerkt werd. Dat gebeurt wanneer iemand anders je nét voor was en de laatste plek wegkaapte. Kies in dat geval een ander tijdsblok of een andere zone.
 
-Enkel voor locaties die met [check-in](./checking-in.md) werken:
+Bij locaties die met [check-in](./checking-in) werken, komen daar nog twee statussen bij:
 
-- **Aanwezig**: je hebt je aanwezigheid bevestigd via de QR-code ter plekke.
-- **Afwezig**: je hebt niet of te laat ingecheckt.
+- **Aanwezig**: je hebt ter plekke de QR-code gescand en je aanwezigheid bevestigd.
+- **Afwezig**: je hebt niet, of niet op tijd, ingecheckt.
 
--> Zie [Inchecken](./checking-in.md) voor meer informatie rond het check-in proces.
+Meer weten over hoe inchecken werkt? Lees dan [Inchecken](./checking-in).

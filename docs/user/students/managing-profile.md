@@ -1,23 +1,23 @@
 # Je profiel beheren
 
-Open je profiel via je profielfoto rechtsboven. Onder **Mijn Profiel** zie je je naam, gebruikersnaam, aantal aankomende reservaties en gereserveerde uren.
+Open je profiel via je profielfoto of het profielicoontje rechtsboven in de navigatiebalk. Onder **Mijn Profiel** zie je je naam, je gebruikersnaam, hoeveel reservaties er nog op je staan te wachten en hoeveel uren je in totaal gereserveerd hebt. Dat laatste mag je gerust als bewijs gebruiken dat je echt wel aan het studeren bent.
 
 ## Profielfoto en gebruikersnaam
 
-Via je profielfoto kan je de beschikbare foto-opties openen. Je gebruikersnaam staat onder je naam. Gebruik de kopieerknop ernaast als een beheerder je gebruikersnaam vraagt om je toe te voegen.
+Klik op je profielfoto om ze te wijzigen. Je gebruikersnaam staat onder je naam. Vraagt een beheerder naar je gebruikersnaam, bijvoorbeeld om je toegang te geven tot een locatie, dan kan je die met de kopieerknop ernaast snel doorsturen.
 
 ## Herinneringen voor reservaties
 
-Bij **Meldingen** kan je e-mailherinneringen voor reservaties aan- of uitzetten. Kies bij **Wanneer wil je een herinnering?** hoeveel tijd vóór de start je een herinnering wil ontvangen: van 30 minuten tot 6 uur. Klik daarna op **Opslaan**.
+Bang om je reservatie te vergeten? Bij **Meldingen** zet je e-mailherinneringen voor je reservaties aan of uit. Kies bij **Wanneer wil je een herinnering?** hoelang op voorhand je een herinnering wil krijgen, ergens tussen 30 minuten en 6 uur voor de start. Klik daarna op **Opslaan**.
 
-Controleer de spammap als je geen herinnering ontvangt. Bekijk je reservaties ook rechtstreeks in Blokmap; een herinnering vervangt de controle van je reservatiestatus niet.
+Geen herinnering ontvangen? Kijk dan even in je spammap. Een herinnering is wel een extraatje: de meest actuele info over je reservaties vind je altijd in Blokmap zelf, bij [je reservaties](./making-reservations#reservaties-terugvinden).
 
 ## Gekoppelde organisaties
 
-Onder **Gekoppelde organisaties** zie je met welke onderwijsinstellingen je profiel verbonden is. Klik op **Koppelen**, kies de juiste organisatie en volg de aanmeldstappen van die instelling.
+Onder **Gekoppelde organisaties** zie je aan welke onderwijsinstellingen je profiel gekoppeld is. Wil je er een toevoegen, klik dan op **Koppelen**, kies je instelling en meld je aan zoals je dat bij die instelling gewend bent.
 
-Gebruik deze optie wanneer je met Google bent aangemeld maar voor een locatie ook je instellingslidmaatschap moet aantonen.
+Dit is vooral handig als je met bijvoorbeeld Google aangemeld bent, maar een locatie wil reserveren die enkel open staat voor studenten van een bepaalde hogeschool of universiteit. Na het koppelen weet Blokmap dat je erbij hoort.
 
 ## Je aanwezigheid bevestigen
 
-De knop **Open scanner** op je profiel opent de scanner voor een QR-code op de locatie. Lees [Inchecken](./checking-in) voor de volledige werkwijze.
+Met de knop **Open scanner** op je profiel open je de scanner om de QR-code op de locatie te scannen. Hoe inchecken precies werkt, lees je bij [Inchecken](./checking-in).

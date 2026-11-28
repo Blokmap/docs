@@ -3,6 +3,23 @@ import { type DefaultTheme, type LocaleSpecificConfig } from 'vitepress';
 export const nl: LocaleSpecificConfig<DefaultTheme.Config> = {
     lang: 'nl',
     themeConfig: {
+        outline: { label: 'Op deze pagina' },
+        docFooter: { prev: 'Vorige pagina', next: 'Volgende pagina' },
+        lastUpdated: { text: 'Laatst bijgewerkt' },
+        notFound: {
+            title: 'PAGINA NIET GEVONDEN',
+            quote: 'Deze pagina bestaat niet (meer). Misschien is ze verplaatst of hernoemd.',
+            linkLabel: 'naar de startpagina',
+            linkText: 'Terug naar de startpagina',
+        },
+        returnToTopLabel: 'Terug naar boven',
+        sidebarMenuLabel: 'Menu',
+        darkModeSwitchLabel: 'Weergave',
+        lightModeSwitchTitle: 'Schakel naar lichte modus',
+        darkModeSwitchTitle: 'Schakel naar donkere modus',
+        langMenuLabel: 'Taal wijzigen',
+        skipToContentLabel: 'Ga naar inhoud',
+
         nav: [
             {
                 text: 'Studenten',
@@ -24,7 +41,7 @@ export const nl: LocaleSpecificConfig<DefaultTheme.Config> = {
                     link: '/user/students/',
                     items: [
                         { text: 'Inloggen', link: '/user/students/#inloggen' },
-                        { text: 'Je weg vinden', link: '/user/students/#je-weg-vinden' },
+                        { text: 'Blokmap gebruiken', link: '/user/students/#blokmap-gebruiken' },
                     ],
                 },
                 {
@@ -82,6 +99,20 @@ export const nl: LocaleSpecificConfig<DefaultTheme.Config> = {
                         {
                             text: 'Als scannen niet lukt',
                             link: '/user/students/checking-in#als-scannen-niet-lukt',
+                        },
+                    ],
+                },
+                {
+                    text: 'Je profiel beheren',
+                    link: '/user/students/managing-profile',
+                    items: [
+                        {
+                            text: 'Herinneringen',
+                            link: '/user/students/managing-profile#herinneringen-voor-reservaties',
+                        },
+                        {
+                            text: 'Gekoppelde organisaties',
+                            link: '/user/students/managing-profile#gekoppelde-organisaties',
                         },
                     ],
                 },
