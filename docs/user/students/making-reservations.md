@@ -10,7 +10,7 @@ Per zone bepaalt de locatie zelf:
 
 - **Of je moet reserveren.** In een zone zonder reservaties kan je gewoon binnenlopen, zolang er nog plaats is.
 - **Of je een vaste zitplaats krijgt.** Bij automatische stoeltoewijzing krijg je van Blokmap een stoelnummer. Zonder stoeltoewijzing kies je ter plaatse zelf een vrije stoel in je gereserveerde zone.
-- **Of je moet inchecken.** In dat geval bevestig je bij aankomst je aanwezigheid door een QR-code te scannen. Hoe dat werkt, lees je bij [Inchecken](./checking-in).
+- **Of je moet inchecken.** In dat geval bevestig je bij aankomst je aanwezigheid door een QR-code te scannen. Dat doe je één keer per reeks aansluitende reservaties, niet per reservatie. Hoe dat werkt, lees je bij [Inchecken](./checking-in).
 
 <!-- Indien er meerdere zones zijn, kan je kiezen waar je wilt zitten binnen de locatie. 
 

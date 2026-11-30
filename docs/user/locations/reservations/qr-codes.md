@@ -28,6 +28,6 @@ Schakel **Check-in via QR-code** in bij de [zone-instellingen](../zones) als bez
 
 ## Wat doet de student?
 
-De student scant de code met de camera-app op een smartphone of via **Open scanner** op het Blokmap-profiel. De student moet de check-in afronden en de succesmelding controleren. Zie de [studentengids voor check-in](/user/students/checking-in).
+De student scant de code met de camera-app op een smartphone of via **Open scanner** op het Blokmap-profiel. De student moet de check-in afronden en de succesmelding controleren. Een student checkt één keer in per reeks aansluitende reservaties: die ene check-in bevestigt ook de reservaties die er naadloos op volgen. Na een onderbreking (bijvoorbeeld een middagpauze) checkt de student opnieuw in bij het begin van de volgende reeks. Zie de [studentengids voor check-in](/user/students/checking-in).
 
 Kan iemand niet inchecken, controleer dan de gebruikte zone of zitplaats, de reservatie en de geldigheid van de code. Pas een reservatiestatus alleen handmatig aan nadat je de aanwezigheid hebt gecontroleerd.
