@@ -16,6 +16,15 @@ Liggen meerdere bloklocaties dicht bij elkaar, dan worden hun pins samengevoegd 
 
 Wil je weten wat er vlak bij jou in de buurt is? Druk dan op de GPS-knop op de kaart. Je browser vraagt eerst toestemming om je locatie te gebruiken. Die locatie wordt enkel gebruikt om de kaart te centreren en wordt nooit opgeslagen.
 
+## Zoeken op naam of plaats
+
+Weet je al waar je naartoe wil? Klik op het vergrootglas rechtsboven in de navigatiebalk, of druk op <kbd>Ctrl</kbd>+<kbd>K</kbd> (<kbd>⌘</kbd>+<kbd>K</kbd> op een Mac). Typ de naam van een bloklocatie, een gemeente of een straat.
+
+- Onder **Bloklocaties** staan de locaties die overeenkomen met je zoekopdracht. Klik erop om de detailpagina te openen.
+- Onder **Locaties** staan plaatsen, zoals gemeentes en straten. Klik erop om de kaart daarheen te verplaatsen.
+
+<Screenshot file="location-search.png" alt="Het zoekvenster met als zoekterm Gent, met bloklocaties en plaatsen als resultaat" />
+
 ## Zoeken met filters
 
 Zie je door de pins de kaart niet meer, of zoek je iets specifieks, zoals een plek met stopcontacten of eentje met unlimited koffie? Gebruik dan de snelfilters boven het overzicht.
@@ -37,7 +46,7 @@ Je kan onder meer filteren op:
 
 ### Geen resultaten?
 
-Filters gelden enkel voor de locaties die op dat moment in beeld zijn op de kaart. Krijg je geen resultaten, dan liggen de locaties die aan je filters voldoen misschien net buiten beeld. Zoom wat uit, dan heb je een grotere kans dat er wél iets tussen zit.
+Filters gelden enkel voor de locaties die op dat moment in beeld zijn op de kaart. Krijg je geen resultaten, dan liggen de locaties die aan je filters voldoen misschien net buiten beeld. Zoom wat uit, of klik op **Vlieg naar dichtstbijzijnde Blokspot** om de kaart naar de dichtstbijzijnde locatie te verplaatsen.
 
 ## Locatiedetails bekijken
 
@@ -49,3 +58,10 @@ Klik op een pin op de kaart of op een locatie in het overzicht om de detailpagin
 Op de detailpagina vind je alles wat je moet weten voor je vertrekt: foto's, een beschrijving, de voorzieningen, het adres en de openingsuren. Werkt de locatie met reservaties, dan kan je van hieruit ook meteen [een plek reserveren](./making-reservations#reservatiekalender-openen).
 
 ![Locatie detailpagina](/assets/location-page.png)
+### Grondplannen
+
+Onder **Wat deze bloklocatie biedt** zie je onder meer hoeveel plaatsen de locatie heeft, hoeveel daarvan je moet reserveren en hoeveel je zonder reservatie kan gebruiken.
+
+Is de locatie opgedeeld in zones, dan staat er soms een **Grondplan** onderaan. Daarop zie je waar elke zone ligt.
+
+<Screenshot file="location-ground-plan.png" alt="Het grondplan op de detailpagina van een locatie, met de zones aangeduid" />

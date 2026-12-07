@@ -53,6 +53,10 @@ export const nl: LocaleSpecificConfig<DefaultTheme.Config> = {
                             link: '/user/students/finding-locations#de-kaart-gebruiken',
                         },
                         {
+                            text: 'Zoeken op naam of plaats',
+                            link: '/user/students/finding-locations#zoeken-op-naam-of-plaats',
+                        },
+                        {
                             text: 'Zoeken met filters',
                             link: '/user/students/finding-locations#zoeken-met-filters',
                         },
@@ -63,8 +67,12 @@ export const nl: LocaleSpecificConfig<DefaultTheme.Config> = {
                     link: '/user/students/making-reservations',
                     items: [
                         {
-                            text: 'Zones en zitplaatsen',
+                            text: 'Wat zijn zones?',
                             link: '/user/students/making-reservations#zones-en-zitplaatsen',
+                        },
+                        {
+                            text: 'Wanneer kan je reserveren?',
+                            link: '/user/students/making-reservations#wanneer-kan-je-reserveren',
                         },
                         {
                             text: 'Reservatiekalender',
@@ -75,12 +83,48 @@ export const nl: LocaleSpecificConfig<DefaultTheme.Config> = {
                             link: '/user/students/making-reservations#reserveren-en-annuleren',
                         },
                         {
+                            text: 'Voorkeur voor een zone',
+                            link: '/user/students/making-reservations#voorkeur-voor-een-zone',
+                        },
+                        {
+                            text: 'Hoe je plaats gekozen wordt',
+                            link: '/user/students/making-reservations#hoe-blokmap-je-plaats-kiest',
+                        },
+                    ],
+                },
+                {
+                    text: 'Study buddies',
+                    link: '/user/students/study-buddies',
+                    items: [
+                        {
+                            text: 'Een buddy toevoegen',
+                            link: '/user/students/study-buddies#een-buddy-toevoegen',
+                        },
+                        {
+                            text: 'Samen reserveren',
+                            link: '/user/students/study-buddies#samen-reserveren',
+                        },
+                    ],
+                },
+                {
+                    text: 'Je reservaties',
+                    link: '/user/students/managing-reservations',
+                    items: [
+                        {
                             text: 'Reservaties terugvinden',
-                            link: '/user/students/making-reservations#reservaties-terugvinden',
+                            link: '/user/students/managing-reservations#reservaties-terugvinden',
                         },
                         {
                             text: 'Reservatiestatus',
-                            link: '/user/students/making-reservations#status-van-een-reservatie',
+                            link: '/user/students/managing-reservations#status-van-een-reservatie',
+                        },
+                        {
+                            text: 'Opnieuw proberen',
+                            link: '/user/students/managing-reservations#opnieuw-proberen',
+                        },
+                        {
+                            text: 'Vroeger vertrekken',
+                            link: '/user/students/managing-reservations#vroeger-vertrekken',
                         },
                     ],
                 },
@@ -106,10 +150,6 @@ export const nl: LocaleSpecificConfig<DefaultTheme.Config> = {
                     text: 'Je profiel beheren',
                     link: '/user/students/managing-profile',
                     items: [
-                        {
-                            text: 'Herinneringen',
-                            link: '/user/students/managing-profile#herinneringen-voor-reservaties',
-                        },
                         {
                             text: 'Gekoppelde organisaties',
                             link: '/user/students/managing-profile#gekoppelde-organisaties',

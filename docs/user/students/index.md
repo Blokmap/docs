@@ -20,10 +20,12 @@ Rondneuzen op de kaart en locaties bekijken kan zonder account. Wil je een plek 
 
    ![Inlogpagina](/assets/auth-page.png)
 
+   Meldde je je eerder al aan via je instelling, dan staat die al geselecteerd en klik je gewoon op **Doorgaan**. Heb je een Blokmap-account met e-mailadres en wachtwoord, kies dan rechtsonder **Inloggen met wachtwoord**.
+
 3. Rond het aanmelden af bij die provider. Kies daarbij telkens hetzelfde account: zo vind je je profiel en reservaties altijd terug, in plaats van per ongeluk een tweede profiel aan te maken.
 
-::: tip Toegang via je onderwijsinstelling
-Sommige locaties zijn enkel toegankelijk voor studenten of personeel van een bepaalde instelling. Heb je je account aangemaakt via bijvoorbeeld Google? Geen probleem: via [je profiel](./managing-profile#gekoppelde-organisaties) koppel je achteraf alsnog je instelling.
+::: tip Plaatsen voor je eigen instelling
+Sommige locaties houden een deel van hun plaatsen vrij voor studenten of personeel van hun eigen instelling. Heb je je account aangemaakt via bijvoorbeeld Google? Geen probleem: via [je profiel](./managing-profile#gekoppelde-organisaties) koppel je achteraf alsnog je instelling.
 :::
 
 ## Blokmap gebruiken
@@ -31,10 +33,10 @@ Sommige locaties zijn enkel toegankelijk voor studenten of personeel van een bep
 In vier stappen van "waar ga ik blokken?" naar "ik zit, de koffie staat klaar":
 
 1. [Zoek een bloklocatie](./finding-locations) met de voorzieningen die je nodig hebt.
-2. [Reserveer je plaats](./making-reservations), als de locatie met reservaties werkt.
-3. [Vind je reservaties terug](./making-reservations#reservaties-terugvinden) om ze te bekijken of te annuleren.
+2. [Reserveer je plaats](./making-reservations), als de locatie met reservaties werkt. Met [study buddies](./study-buddies) reserveer je meteen voor je vrienden mee.
+3. [Vind je reservaties terug](./managing-reservations) om ze te bekijken of te annuleren.
 4. [Check in](./checking-in) bij aankomst, als de locatie daarom vraagt.
 
-Je instellingen, zoals herinneringen en gekoppelde instellingen, beheer je via [je profiel](./managing-profile).
+Je gekoppelde instellingen en je study buddies beheer je via [je profiel](./managing-profile).
 
 [^blokmap]: **B**lok**L**ocaties **O**p **K**aart **M**et **A**anduidende **P**ins.

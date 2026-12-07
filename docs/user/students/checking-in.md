@@ -1,20 +1,22 @@
 # Inchecken
 
-Sommige locaties vragen je om bij aankomst je aanwezigheid te bevestigen door een QR-code te scannen. Zo weten ze wie er echt zit, en kunnen ze plekken van no-shows vrijgeven voor andere studenten. Of je moet inchecken, en vanaf wanneer, zie je in het [overzicht van je reservatie](./making-reservations#reservaties-terugvinden).
+Sommige locaties vragen je om bij aankomst je aanwezigheid te bevestigen door een QR-code te scannen. Zo weten ze wie er echt zit, en kunnen ze plekken van no-shows vrijgeven voor andere studenten. Of je moet inchecken, en vanaf wanneer, zie je in het [overzicht van je reservatie](./managing-reservations#het-overzicht-van-een-reservatie).
 
 Je kan enkel inchecken tijdens de check-inperiode. Standaard loopt die van 30 minuten vóór tot 30 minuten na de start van je reservatie, maar elke locatie kan dat anders instellen. Heb je meerdere aansluitende tijdsblokken gereserveerd, dan telt de start van het eerste blok (zie [Hoe vaak moet je inchecken?](#hoe-vaak-moet-je-inchecken)).
 
 ## Hoe vaak moet je inchecken?
 
-Je checkt **één keer in per aaneengesloten reeks reservaties**, niet per reservatie. Reservaties die naadloos op elkaar aansluiten, vormen samen één reeks. Eén check-in bij het begin van die reeks bevestigt meteen ook alle reservaties die erop volgen.
+Je checkt **één keer in per aaneengesloten blok reservaties**, niet per reservatie. Reservaties die op elkaar aansluiten, vormen samen één blok. Eén check-in bij het begin van dat blok bevestigt meteen ook alle reservaties die erop volgen.
 
-Zit er een onderbreking tussen je reservaties, bijvoorbeeld omdat je gaat lunchen, dan heb je twee aparte reeksen. Je checkt dan opnieuw in bij het begin van elke reeks.
+Zit er een onderbreking tussen je reservaties, bijvoorbeeld omdat je gaat lunchen, dan heb je twee aparte blokken. Je checkt dan opnieuw in bij het begin van elke blok.
 
-::: info Voorbeeld: één reeks, één check-in
+Moet je halverwege een blok [van plaats wisselen](./making-reservations#wisselen-van-plaats), dan hoef je niet opnieuw in te checken. Ga op het aangegeven tijdstip gewoon naar je nieuwe plaats.
+
+::: info Voorbeeld: één blok, één check-in
 Je reserveert vier opeenvolgende tijdsblokken van 1,5 uur: van 9:00 tot 15:00, zonder onderbreking. Je checkt **één keer** in, bij aankomst rond 9:00. Daarmee zijn alle vier je reservaties bevestigd.
 :::
 
-::: info Voorbeeld: twee reeksen, twee check-ins
+::: info Voorbeeld: twee blokken, twee check-ins
 Je reserveert van 9:00 tot 12:00 en van 13:30 tot 18:00, met een middagpauze ertussen. Je checkt **twee keer** in: één keer bij aankomst rond 9:00, en opnieuw wanneer je terugkomt rond 13:30. Vergeet je die tweede check-in, dan worden je reservaties van de namiddag als **Afwezig** gemarkeerd.
 :::
 
@@ -35,6 +37,8 @@ Je reserveert van 9:00 tot 12:00 en van 13:30 tot 18:00, met een middagpauze ert
 3. Ben je nog niet aangemeld, meld je dan aan met hetzelfde account waarmee je gereserveerd hebt.
 
 4. Je ziet meteen of je check-in gelukt is. Lukt het niet, dan vertelt een foutmelding je waarom. Kijk in dat geval even bij [Als scannen niet lukt](#als-scannen-niet-lukt).
+
+Heb je later die dag nog een blok op dezelfde locatie, dan meldt de pagina dat na het inchecken. Scan voor dat blok opnieuw zodra de check-inperiode ervan begint. Scan je terwijl je al ingecheckt bent, dan zie je **Je bent al ingecheckt** en hoef je niets meer te doen.
 
 ## Je zitplaats vinden
 
