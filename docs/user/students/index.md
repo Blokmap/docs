@@ -10,7 +10,7 @@ Op deze website lees je hoe je het platform gebruikt en vind je antwoorden op ve
 
 ## Inloggen
 
-Rondneuzen op de kaart en locaties bekijken kan zonder account. Wil je een plek reserveren of inchecken, dan heb je wel een eigen account nodig, zodat we weten welke reservatie bij wie hoort.
+De kaart gebruiken en locaties bekijken kan zonder account. Wil je een plek reserveren op een reserveerbare locatie, dan heb je wel een eigen account nodig, zodat we weten welke reservatie bij wie hoort.
 
 1. Open Blokmap en klik op het profielicoontje rechtsboven in de navigatiebalk.
 
@@ -29,8 +29,6 @@ Sommige locaties houden een deel van hun plaatsen vrij voor studenten of persone
 :::
 
 ## Blokmap gebruiken
-
-In vier stappen van "waar ga ik blokken?" naar "ik zit, de koffie staat klaar":
 
 1. [Zoek een bloklocatie](./finding-locations) met de voorzieningen die je nodig hebt.
 2. [Reserveer je plaats](./making-reservations), als de locatie met reservaties werkt. Met [study buddies](./study-buddies) reserveer je meteen voor je vrienden mee.
