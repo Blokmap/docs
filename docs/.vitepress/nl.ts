@@ -161,40 +161,50 @@ export const nl: LocaleSpecificConfig<DefaultTheme.Config> = {
                 {
                     text: 'Aan de slag',
                     items: [
-                        {
-                            text: 'Overzicht',
-                            link: '/user/locations/',
-                        },
+                        { text: 'Locatiedashboard', link: '/user/locations/' },
                         { text: 'Locatie aanmaken', link: '/user/locations/creating-location' },
-                        { text: 'Zones en zitplaatsen', link: '/user/locations/zones' },
                     ],
                 },
                 {
-                    text: 'Instellingen',
-                    link: '/user/locations/settings/',
+                    text: 'Locatie instellen',
                     items: [
-                        { text: 'Algemeen', link: '/user/locations/settings/general' },
-                        { text: 'Afbeeldingen', link: '/user/locations/settings/images' },
-                    ],
-                },
-                {
-                    text: 'Openingstijden',
-                    items: [
-                        { text: 'Enkele openingstijden', link: '/user/locations/openings/' },
                         {
-                            text: 'Herhalende openingstijden',
-                            link: '/user/locations/openings/repeating',
+                            text: 'Locatiegegevens',
+                            link: '/user/locations/settings/',
+                            items: [
+                                {
+                                    text: 'Algemene gegevens',
+                                    link: '/user/locations/settings/general',
+                                },
+                                { text: 'Afbeeldingen', link: '/user/locations/settings/images' },
+                            ],
+                        },
+                        { text: 'Zones', link: '/user/locations/zones' },
+                        { text: 'Grondplannen', link: '/user/locations/ground-plans' },
+                        {
+                            text: 'Openingsuren',
+                            link: '/user/locations/openings/',
+                            items: [
+                                {
+                                    text: 'Herhalen en opdelen',
+                                    link: '/user/locations/openings/repeating',
+                                },
+                            ],
                         },
                     ],
                 },
                 {
-                    text: 'Reservaties',
+                    text: 'Dagelijks beheer',
                     items: [
+                        { text: 'Reservaties', link: '/user/locations/reservations/' },
                         {
-                            text: 'Reservaties beheren',
-                            link: '/user/locations/reservations/',
+                            text: 'Reservatievenster',
+                            link: '/user/locations/reservations/booking-window',
                         },
-                        { text: 'Aanwezigheden', link: '/user/locations/reservations/qr-codes' },
+                        {
+                            text: 'Check-in en QR-codes',
+                            link: '/user/locations/reservations/qr-codes',
+                        },
                         {
                             text: 'Strafpunten',
                             link: '/user/locations/reservations/penalty-points',
@@ -202,10 +212,10 @@ export const nl: LocaleSpecificConfig<DefaultTheme.Config> = {
                     ],
                 },
                 {
-                    text: 'Toegangsbeheer',
+                    text: 'Team & toegang',
                     items: [
                         { text: 'Beheerders', link: '/user/locations/access/' },
-                        { text: 'Rollen & Rechten', link: '/user/locations/access/roles' },
+                        { text: 'Rollen en rechten', link: '/user/locations/access/roles' },
                         { text: 'Blacklist', link: '/user/locations/blacklist' },
                     ],
                 },
@@ -213,31 +223,20 @@ export const nl: LocaleSpecificConfig<DefaultTheme.Config> = {
             '/user/institutions/': [
                 {
                     text: 'Aan de slag',
-                    items: [{ text: 'Dashboard & Overzicht', link: '/user/institutions/' }],
+                    items: [{ text: 'Organisatiedashboard', link: '/user/institutions/' }],
                 },
                 {
-                    text: 'Locaties',
+                    text: 'Structuur',
                     items: [
-                        {
-                            text: 'Locaties beheren',
-                            link: '/user/institutions/locations',
-                        },
+                        { text: 'Locaties', link: '/user/institutions/locations' },
+                        { text: 'Leden', link: '/user/institutions/members' },
                     ],
                 },
                 {
-                    text: 'Leden',
-                    items: [
-                        {
-                            text: 'Leden beheren',
-                            link: '/user/institutions/members',
-                        },
-                    ],
-                },
-                {
-                    text: 'Toegangsbeheer',
+                    text: 'Toegangscontrole',
                     items: [
                         { text: 'Beheerders', link: '/user/institutions/access/' },
-                        { text: 'Rollen & Rechten', link: '/user/institutions/access/roles' },
+                        { text: 'Rollen en rechten', link: '/user/institutions/access/roles' },
                         { text: 'Blacklist', link: '/user/institutions/blacklist' },
                     ],
                 },

@@ -54,7 +54,7 @@ Sommige locaties gebruiken een wachtzaal op het moment dat nieuwe reservaties vr
 
 Reserveer je terwijl de wachtzaal open is, dan krijgt je reservatie eerst de status **Wachtzaal**. Zodra de nieuwe reservaties vrijkomen, worden de plaatsen verloot onder iedereen in de wachtzaal. Tot dan zie je in het overzicht van je reservatie hoelang het nog duurt tot de loting. Daarna is je reservatie **Bevestigd** of **Afgewezen**.
 
-Iedereen in de wachtzaal maakt kans. Wie vroeger aanschuift, of al langer een Blokmap-account heeft, maakt een iets grotere kans om eerst aan de beurt te komen. Reserveer je samen met [study buddies](./study-buddies), dan wordt jullie groep als één geheel verloot.
+Iedereen in de wachtzaal maakt kans. Reserveer je samen met [study buddies](./study-buddies), dan wordt jullie groep als één geheel verloot.
 
 ## Reservatiekalender openen
 

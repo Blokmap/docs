@@ -1,15 +1,12 @@
 # Strafpunten
 
-::: warning Waarschuwing
-Het strafpuntensysteem is momenteel in ontwikkeling en is binnenkort beschikbaar.
+::: warning In ontwikkeling
+Strafpunten zijn nog in ontwikkeling. Je kan er als beheerder nog niets mee instellen of bekijken.
 :::
 
-Wanneer een student niet komt opdagen voor een reservatie (een _no-show_), worden er strafpunten aan hun profiel toegekend. Deze strafpunten zijn platformbreed: punten die op de ene locatie zijn verzameld, tellen ook mee op alle andere locaties binnen Blokmap.
+Blokmap houdt al bij wanneer een student niet incheckt voor een reservatie in een zone met [check-in via QR-code](./qr-codes). Zo'n gemiste check-in telt mee voor het hele platform, niet enkel voor jouw locatie.
 
-Als locatiebeheerder bepaal je echter zelf hoe strikt je deze strafpunten hanteert voor jouw specifieke locatie:
+Wat je nu al kan doen tegen studenten die vaak niet komen opdagen:
 
-- **In- of uitschakelen**: Kies of je voor jouw locatie wel of geen strafpuntensysteem wilt gebruiken.
-
-- **Geldigheid**: Bepaal hoelang strafpunten meetellen. Je kunt bijvoorbeeld instellen dat punten ouder dan één maand worden genegeerd. Zo voorkom je dat studenten permanent worden uitgesloten van reserveringen.
-
-- **Drempelwaarde**: Stel in vanaf welk aantal actieve strafpunten een student automatisch wordt geblokkeerd voor het maken van nieuwe reservaties op jouw locatie.
+- de reservatie laten vervallen: wie niet incheckt, krijgt vanzelf de status **Afwezig** en de plaats komt vrij;
+- de student op de [blacklist](../blacklist) van je locatie zetten.

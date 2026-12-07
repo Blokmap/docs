@@ -1,1 +1,0 @@
-De capaciteit en reservatie-instellingen worden per zone ingesteld. Open **Zones** op het locatiedashboard voor reserveerbaarheid, automatische stoeltoewijzing en QR-check-in. Lees [Zones en zitplaatsen](/user/locations/zones) voor de werkwijze.

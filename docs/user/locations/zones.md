@@ -1,35 +1,90 @@
-# Zones en zitplaatsen
+# Zones
 
-Een locatie kan uit meerdere zones bestaan, bijvoorbeeld wanneer er meerdere aparte ruimtes zijn met aparte openingsuren, reserveerbaarheid of instellingen. De capaciteit, openingsuren en reservatie-instellingen worden daarom per zone beheerd. **Elke locatie heeft altijd minstens één zone** (de *default* zone).
+Een zone is een deel van je locatie met een eigen aantal plaatsen en eigen regels voor reserveren en inchecken. Denk aan een leeszaal, een stille ruimte en een groepslokaal in hetzelfde gebouw. Elke locatie start met één zone die de hele locatie omvat.
 
-## Een zone toevoegen
+De [openingsuren](./openings/) gelden voor de hele locatie, dus voor alle zones samen.
 
-1. Open **Zones** op het locatiedashboard.
+Klik op **Zones** in de balk bovenaan het dashboard, of op de kaart **Zones & Reserveren**. Daarvoor heb je het recht **Instellingen Beheren** nodig. Bovenaan wissel je tussen **Zones** en [Grondplannen](./ground-plans).
 
-![Zone overzicht](/assets/zone-dashboard.png)
+## Hoe studenten een plaats krijgen
 
-2. Klik op **Zone toevoegen**.
+Een student reserveert een tijdslot op de locatie, niet in een bepaalde zone. Blokmap zoekt een vrije plaats in een reserveerbare zone. De student kan aangeven in welke zones die het liefst zit, en study buddies die samen reserveren, komen in dezelfde zone terecht zolang er plaats is. Lees [Hoe Blokmap je plaats kiest](/user/students/making-reservations#hoe-blokmap-je-plaats-kiest) in de studentenhandleiding.
 
-![Zone pop-up](/assets/zone-popup.png)
+Plaatsen in een zone die niet reserveerbaar is, zien studenten als plaatsen **Zonder reservatie**: daar kan je gewoon binnenlopen.
 
-3. Geef de zone een herkenbare **naam** en vul het **aantal plaatsen** in.
-4. Kies de **reservatie- en check-in-instellingen**.
-   | Instelling | Betekenis |
-   | --- | --- |
-   | Reservaties inschakelen | Bezoekers moeten vooraf een plaats in deze zone reserveren. |
-   | Automatisch individuele stoelen aanwijzen | Blokmap wijst bij een reservatie automatisch een stoelnummer toe. Zonder deze optie kiest de student ter plaatse een vrije plaats binnen de zone. |
-   | Check-in via QR-code inschakelen | Bezoekers bevestigen hun reservatie met de QR-code op de locatie. |
-   ::: tip Check-inperiode
-   Indien check-in met QR-codes wordt ingeschakeld, bepaalt de check-inperiode het interval waarin studenten hun aanwezigheid kunnen bevestigen.
-   Standaard staat dit ingesteld op 30 minuten vóór en 30 minuten ná de aanvang van een reservatie.
-   Studenten hebben dan 1 uur de tijd om hun aanwezigheid te bevestigen.
-   :::
-5. Klik op **Aanmaken** om de zone te bewaren, of op **Annuleren** om te stoppen.
+## Het overzicht
 
-## Bestaande zones beheren
+Per zone zie je de naam, het aantal zitplaatsen, de periode waarin de zone actief is en het grondplan waarop ze staat. De kolommen **Reserveerbaarheid**, **QR check-in** en **Stoelreservatie** tonen de belangrijkste instellingen. Zones die afgelopen zijn, staan grijs onderaan.
 
-Het overzicht toont de naam, capaciteit en ingestelde opties van elke zone. Open het actiemenu rechts in de rij voor de beschikbare beheeracties. Controleer bij wijzigingen ook de gevolgen voor bestaande reservaties.
+Zoek een zone met **Zones zoeken**. Klik op een zone om ze te bewerken.
 
-![Popover met zone-acties](/assets/zone-action-menu.png)
+<Screenshot file="location-zones.png" alt="Het overzicht van de zones van een locatie, met per zone het aantal plaatsen, de reserveerbaarheid, QR check-in en stoelreservatie" />
 
-Voor check-in-codes en downloadbare labels ga je naar [Aanwezigheid via QR-codes](./reservations/qr-codes).
+## Een zone toevoegen of bewerken
+
+Klik op **Zone toevoegen**, of klik op een bestaande zone. Je komt op een pagina met deze onderdelen:
+
+### Zonegegevens
+
+Geef de zone een **Naam** die studenten ter plaatse herkennen, bijvoorbeeld "Leeszaal 1e verdieping". De Nederlandse naam is verplicht, Engels en Frans zijn optioneel.
+
+### Afbeelding van de zone
+
+Voeg eventueel één foto toe, zodat studenten de zone herkennen. De foto wordt bijgesneden in de verhouding 16:9.
+
+### Capaciteit en zichtbaarheid
+
+- **Zitplaatsen**: hoeveel plaatsen de zone telt.
+- **Actief vanaf**: de eerste dag waarop de zone bestaat.
+- **Actief tot**: de eerste dag waarop de zone niet meer bestaat. Laat dit leeg als de zone blijft bestaan.
+
+Buiten die periode zien studenten de zone niet en kan niemand er reserveren. Een zone verbergen doe je dus door een einddatum in te vullen.
+
+### Reservatie-instellingen
+
+- **Reserveerbaar vanaf** en **Reserveerbaar tot**: de dagen waarvoor studenten een plaats in deze zone kunnen reserveren. De einddatum telt niet mee. Laat **Reserveerbaar vanaf** leeg om reservaties in deze zone uit te schakelen.
+- **Automatisch individuele stoelen aanwijzen.**: elke reservatie krijgt een stoelnummer. Staat dit uit, dan kiest de student ter plaatse zelf een vrije plaats in de zone.
+
+Wanneer studenten een tijdslot kunnen reserveren, stel je in bij het [reservatievenster](./reservations/booking-window).
+
+### Check-in
+
+Dit onderdeel verschijnt als de zone reserveerbaar is.
+
+- **Check-in via QR-code inschakelen**: studenten bevestigen hun aanwezigheid door een QR-code te scannen. Zie [Check-in en QR-codes](./reservations/qr-codes).
+- **Check-inperiode**: wanneer studenten kunnen inchecken, ten vroegste 2 uur voor en ten laatste 6 uur na de start van hun tijdslot. Standaard is dat van 30 minuten voor tot 30 minuten na de start.
+
+Wie niet incheckt tijdens die periode, krijgt automatisch de status **Afwezig** en de plaats komt vrij.
+
+Klik bovenaan op **Aanmaken** of **Opslaan**.
+
+<Screenshot file="location-zone-form.png" alt="De pagina om een zone te bewerken, met de onderdelen Zonegegevens, Capaciteit en zichtbaarheid, Reservatie-instellingen en Check-in" />
+
+## Een zone opsplitsen
+
+Wil je vanaf een bepaalde datum een zone in twee verdelen, laat de oude zone dan eindigen op die datum en laat de nieuwe zones op diezelfde dag starten.
+
+Een voorbeeld: de leeszaal met 80 plaatsen wordt vanaf 1 maart een stille zaal en een groepszaal van elk 40 plaatsen.
+
+1. Vul bij de leeszaal **Actief tot** 1 maart in.
+2. Voeg de zone "Stille zaal" toe met 40 **Zitplaatsen** en **Actief vanaf** 1 maart.
+3. Doe hetzelfde voor "Groepszaal".
+
+## Meerdere zones tegelijk aanpassen
+
+1. Vink de zones aan, of klik op **Alle getoonde zones selecteren**.
+2. Klik op **Selectie bewerken**.
+3. Kies in het venster **Geselecteerde zones bewerken** wat je wil wijzigen:
+   - bij **Stoelreservatie** en **Check-in**: **Aan**, **Uit** of **Behouden**;
+   - vink **Reserveerbaarheid**, **Actieve periode wijzigen** of **Check-inperiode wijzigen** aan om voor alle geselecteerde zones dezelfde data of dezelfde periode in te stellen.
+4. Klik op **Wijzigingen toepassen**.
+
+Enkel wat je wijzigt, wordt toegepast. Met **Behouden** houdt elke zone haar eigen instelling. Lukt het voor sommige zones niet, dan zie je welke, en probeer je het voor die zones opnieuw met **Opnieuw proberen**.
+
+<Screenshot file="location-zones-bulk.png" alt="Het venster Geselecteerde zones bewerken, met de keuzes Behouden, Aan en Uit en de vinkjes voor data en check-inperiode" />
+
+## Een zone verwijderen
+
+Klik naast de zone op **Verwijderen** en bevestig. Alle reservaties in die zone worden mee verwijderd, ook die uit het verleden.
+
+Wil je een zone niet meer gebruiken, vul dan liever een **Actief tot** in. Dan blijven de reservaties bewaard. Verwijder ook nooit de laatste zone van je locatie: zonder zone kan niemand reserveren.

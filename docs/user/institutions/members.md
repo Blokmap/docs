@@ -1,19 +1,25 @@
-# Leden beheren
+# Leden
 
-::: info :construction: In onderhoud
-Momenteel dient deze lijst vooral als overzicht van wie zoal heeft ingelogd met hun organisatie-account (via de IDP). Momenteel werken we aan de optie om mensen toegang te ontzeggen tot hun account, zodat ze er niet meer mee kunnen inloggen of kunnen reserveren op organisatiespecifieke locaties.
-:::
+Open **Leden** onder **Structuur** op het organisatiedashboard. Je ziet er de profielen die aan je organisatie gekoppeld zijn, met hun status: **Actief**, **Banned** of **Verwijderd**. Voor deze pagina heb je het recht **Profielen Beheren** nodig.
 
-Open **Leden** op het organisatiedashboard om gebruikers te bekijken die aan de organisatie gekoppeld zijn. Gebruik de zoekbalk en de beschikbare filters om een profiel terug te vinden.
+<Screenshot file="institution-members.png" alt="De pagina Leden van een organisatie, met de tabel van gekoppelde profielen en de knop Lid toevoegen" />
 
-Lidmaatschap geeft op zichzelf geen beheerdersrechten. Beheertoegang regel je afzonderlijk via [Beheerders](./access/). Dit overzicht dient vooral ter administratie en rapportering.
+Een lid is geen beheerder. Lidmaatschap geeft geen rechten om iets te beheren. Beheerders voeg je toe via [Beheerders](./access/).
 
-## Handmatig toevoegen
+## Hoe iemand lid wordt
 
-Gebruik de toevoegactie op de ledenpagina als een profiel handmatig gekoppeld moet worden. Zoek op de Blokmap-gebruikersnaam en controleer dat je de juiste persoon selecteert voordat je bevestigt.
+Meldt iemand zich bij Blokmap aan via het account van je organisatie, dan wordt die persoon automatisch lid. Studenten die zich met bijvoorbeeld Google aanmeldden, kunnen hun profiel achteraf zelf koppelen via **Gekoppelde organisaties** op hun [profiel](/user/students/managing-profile#gekoppelde-organisaties).
 
-Vraag de student om de gebruikersnaam vanuit het eigen profiel te kopiëren als je het profiel niet terugvindt.
+## Handmatig een lid toevoegen
 
-## Lidmaatschap en blokkeringen
+1. Klik op **Lid toevoegen**.
+2. Zoek de persoon bij **Gebruikersnaam**, of typ de exacte gebruikersnaam.
+3. Klik op **Opslaan**.
 
-Voor een toegangsblokkering gebruik je de [Blacklist](./blacklist). Dat is een afzonderlijke beheeractie en geen vervanging voor het wijzigen van een organisatie-account.
+Vraag de persoon om de gebruikersnaam vanuit het eigen profiel te kopiëren als je het profiel niet terugvindt.
+
+Een lid verwijderen kan je niet zelf. Wil je iemand de toegang tot de locaties van je organisatie ontzeggen, gebruik dan de [Blacklist](./blacklist).
+
+## Plaatsen voor leden
+
+Blokmap kan per zone een deel van de plaatsen voorbehouden voor leden van je organisatie. Die plaatsen kunnen alleen leden reserveren. Dit stel je niet zelf in: neem contact op via [contact@blokmap.com](mailto:contact@blokmap.com) als je dat wil.

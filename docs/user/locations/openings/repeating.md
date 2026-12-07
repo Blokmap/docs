@@ -1,31 +1,46 @@
-# Herhalende openingstijden
+# Herhalen en opdelen
 
-Binnen grotere locaties is het efficiënter om openingstijden niet dag per dag in te voeren. Daarom biedt Blokmap functionaliteit voor herhalende (repeterende) openingstijden en om automatisch openingstijden op te delen in vaste blokken (bv. van één uur).
+Je hoeft openingstijden niet dag per dag in te voeren. Bij het toevoegen van een openingstijd kan je ze opdelen in kortere tijdsloten en herhalen op andere dagen. Dat kan enkel in het venster **Openingstijd Toevoegen**, niet bij het bewerken.
 
-## Herhaling instellen
+## Opdelen in tijdsloten
 
-Tijdens het creëren of bewerken van een openingstijd, kun je via een handig vinkje ervoor kiezen om herhaling te configureren voor die periode.
+Studenten reserveren per openingstijd. Is je locatie open van 8:00 tot 18:00 in één openingstijd, dan reserveert een student de hele dag. Wil je dat studenten per blok reserveren, deel de dag dan op.
 
-Nadat je deze optie aanvinkt, selecteer je op welke **weekdagen** de herhaling actief moet zijn en **tot welke datum** deze herhaald moet worden. Nadat je de instellingen bewaart, creëert het systeem vervolgens volautomatisch openingstijden met vergelijkbare instellingen voor elke dag van de geselecteerde weekdagen tot en met de gekozen einddatum.
+1. Vink **Opdelen in tijdsloten** aan.
+2. Kies de **Duur per tijdslot**: 15 of 30 minuten, of 1, 1,5, 2, 3 of 4 uur.
 
-![Dialoogvenster herhalende openingstijden](/assets/location-openings-dialog-repetition.png)
+Blokmap maakt dan één openingstijd per tijdslot. Blijft er op het einde een stuk over, dan wordt dat een korter laatste tijdslot. Van 8:00 tot 17:00 in blokken van 2 uur geeft 8:00–10:00, 10:00–12:00, 12:00–14:00, 14:00–16:00 en 16:00–17:00.
 
-## Herhalingen aanpassen en verwijderen
+Een student die meerdere aansluitende tijdsloten reserveert, checkt maar één keer in.
 
-Wanneer je een openingstijd uit de kalender aanklikt, kan je deze opnieuw bewerken. Als de geselecteerde openingstijd oorspronkelijk werd aangemaakt op basis van een herhaling, kan je ervoor kiezen om alle wijzigingen toe te passen op de volledige herhalende reeks (bijvoorbeeld om het aanvangsuur en einduur of de zitplaatsen te wijzigen) of de gehele reeks te verwijderen.
+<Screenshot file="location-openings-slots.png" alt="Het venster Openingstijd Toevoegen met Opdelen in tijdsloten aangevinkt en een duur van 2 uur" />
 
-![Aanpassen of verwijderen van een reeks](/assets/location-openings-dialog-repetition-update.png)
+## Herhalen
 
-Alle openingstijden in de groep waarop de aanpassingen doorgevoerd zullen worden getoond in een tabel.
+1. Vink **Herhaling inschakelen** aan.
+2. Kies bij **Dagen** op welke weekdagen de openingstijd terugkomt. Standaard zijn dat maandag tot en met vrijdag.
+3. Kies de **Einddatum**. Standaard is dat twee weken na vandaag. Op de einddatum zelf komt er ook nog een openingstijd.
+4. Klik op **Toevoegen**.
 
-::: warning Ontkoppelen van een reeks
-Als je een specifieke openingstijd binnen een reeks aanpast, maar je kiest er bewust voor om deze update **niet** toe te passen op de volledige reeks, dan wordt deze openingstijd definitief losgekoppeld van die herhalende reeks.
+Blokmap maakt een openingstijd op elke gekozen weekdag, van de **Datum** tot en met de **Einddatum**. Valt de **Datum** zelf op een weekdag die je niet aanvinkte, dan komt er die dag geen openingstijd.
+
+<Screenshot file="location-openings-repeat.png" alt="Het venster Openingstijd Toevoegen met Herhaling inschakelen aangevinkt, de gekozen weekdagen en de einddatum" />
+
+Je kan opdelen en herhalen combineren. Van 8:00 tot 17:00 in blokken van 2 uur, elke weekdag tot het einde van de examenperiode, maak je zo in één keer aan.
+
+## Groepen
+
+Openingstijden die je samen aanmaakt met **Herhaling inschakelen**, vormen een groep. Combineer je herhalen met opdelen, dan vormt elk tijdslot een eigen groep: alle tijdsloten van 10:00 tot 12:00 samen, alle tijdsloten van 12:00 tot 14:00 samen, enzovoort. Zo pas je eenzelfde tijdslot op alle dagen in één keer aan.
+
+## Een groep wijzigen of verwijderen
+
+Klik op een openingstijd uit de groep. In het venster **Openingstijd Bewerken**:
+
+- Vink **Wijzigingen toepassen op hele groep** aan om je wijziging door te voeren op alle openingstijden van de groep na vandaag. Een tabel toont welke openingstijden mee veranderen. Wijzig je de datum, dan schuiven alle openingstijden van de groep evenveel dagen op.
+- Klik op **Verwijder Groep** om alle openingstijden van de groep na vandaag te verwijderen, samen met hun reservaties.
+
+<Screenshot file="location-openings-group.png" alt="Het venster Openingstijd Bewerken met Wijzigingen toepassen op hele groep aangevinkt en de tabel met de openingstijden die mee veranderen" />
+
+::: warning Losgekoppeld van de groep
+Wijzig je één openingstijd zonder **Wijzigingen toepassen op hele groep** aan te vinken, dan hoort die openingstijd daarna niet meer bij de groep. Latere wijzigingen aan de groep gelden dan niet meer voor haar.
 :::
-
-## Automatisch opdelen in blokken
-
-Wil je een dag opdelen in kleinere reservatieblokken? Dat kan eenvoudig door één openingstijd aan te maken. Zo kun je bijvoorbeeld een locatie die open is van 8.00 tot 17.00 uur automatisch opdelen in reservatieblokken van één uur.
-
-![Dialoogvenster opdelen in blokken](/assets/location-openings-dialog-blocks.png)
-
-Dit levert hetzelfde resultaat op als wanneer je voor elk uur afzonderlijk een openingstijd zou aanmaken, maar kan je heel wat tijd en werk besparen.

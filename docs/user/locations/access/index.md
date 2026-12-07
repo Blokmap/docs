@@ -1,26 +1,36 @@
-# Toegangsbeheer
+# Beheerders
 
-Op de pagina voor toegangsbeheer krijg je een overzicht van alle locatiebeheerders en hun bijbehorende rollen (en de bijpassende rechten). Vanuit dit overzicht is het eenvoudig om het beheer van je locatie te regelen.
+Klik op **Beheerders** in de balk bovenaan het dashboard. Op de pagina **Locatiebeheerders** zie je wie de locatie mag beheren, met welke [rol](./roles) en sinds wanneer. Daarvoor heb je het recht **Leden Beheren** nodig.
 
-![Beheerders overzicht](/assets/location-managers.png)
+Klik op een rol om te zien welke rechten erbij horen.
 
-## Beheerders toevoegen, aanpassen en verwijderen
+## Een beheerder toevoegen
 
-Vanaf het overzicht kun je nieuwe personen als beheerder toevoegen. Via de knop rechtsboven open je een dialoogvenster:
+1. Klik rechtsboven op **Lid toevoegen**. Ondanks de naam voeg je hier een beheerder toe.
+2. Zoek de persoon bij **Gebruikersnaam**. Je kan zoeken op gebruikersnaam, voornaam of achternaam, of de exacte gebruikersnaam typen.
+3. Kies een **Rol**. Je ziet enkel rollen met rechten die je zelf ook hebt.
+4. Klik op **Opslaan**.
 
-1. **Zoeken**: Je kunt direct zoeken op de gebruikersnaam van de persoon binnen Blokmap.
-2. **Rol toewijzen**: Ken direct een specifieke rol toe, of laat dit veld leeg als je de persoon later een rol wil geven.
+Vind je de persoon niet, vraag dan om de gebruikersnaam van het eigen profiel te kopiëren.
 
-![Beheerder toevoegen](/assets/location-managers-dialog.png)
+Een beheerder zonder rol (**Geen rol**) kan het dashboard openen, maar verder niets beheren.
 
-Het is vanuit het overzicht ook eenvoudig om iemand weer uit het beheer te verwijderen, alsook hun rol aan te passen.
+<Screenshot file="location-administrator-add.png" alt="Het venster om een beheerder toe te voegen, met de velden Gebruikersnaam en Rol" />
 
-::: warning Rechten vereist
-Je kunt alleen andere beheerders toevoegen of verwijderen als je eigen rechten of rol dit toelaten.
+
+## Rol wijzigen of toegang intrekken
+
+Open het actiemenu naast een beheerder:
+
+- **Rol wijzigen**: kies een andere rol. De wijziging is meteen bewaard.
+- **Verwijderen**: de persoon verliest meteen de toegang. Er komt geen bevestiging.
+
+::: warning Sluit jezelf niet buiten
+Blokmap houdt je niet tegen als je de laatste beheerder met de rol **Admin** verwijdert, of je eigen rol wijzigt. Zorg dat er altijd iemand overblijft die beheerders en rollen kan beheren.
 :::
 
-## Externe beheerders (Organisaties)
+## Toegang via een organisatie
 
-Wanneer je locatie onder een overkoepelende organisatie (bv. een onderwijsinstelling) valt, hebben alle beheerders van die organisatie automatisch ook toegang tot jouw specifieke locatie.
+Valt je locatie onder een organisatie, dan hebben de beheerders van die organisatie met **Locaties Beheren** of **Organisatiebeheerder** volledige toegang tot je locatie. Zij staan niet in deze lijst.
 
-Je kunt deze informatie raadplegen onder de tabel. Hier zie je de betreffende organisatie waar de locatie onder valt. Indien je zelf beheerder bent van deze organisatie, kan je verder doorklikken om de gebruikers te zien die de rechten op deze locatie overerven via de organisatie in kwestie.
+Ben je zelf beheerder van de organisatie, dan zie je onder de lijst **Ook via … kunnen mensen toegang hebben.** Wie dat is, beheer je bij de [beheerders van de organisatie](/user/institutions/access/).

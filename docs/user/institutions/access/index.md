@@ -1,24 +1,24 @@
-# Beheerders beheren
+# Beheerders
 
-Open **Beheerders** onder **Toegangscontrole** op het organisatiedashboard. Hier beheer je personen met beheertoegang. Gewone [leden](../members) hebben die toegang niet automatisch.
+Open **Beheerders** onder **Toegangscontrole** op het organisatiedashboard. Hier beheer je wie de organisatie mag beheren, en met welke [rol](./roles). Voor deze pagina heb je het recht **Leden Beheren** nodig.
 
-::: tip :bulb: Zelfde werking als locatiebeheerders
- Het beheren van organisatiebeheerders werkt op dezelfde manier als het beheren van locatiebeheerders. Raadpleeg de [documentatie over locatiebeheerders](../../locations/access/) voor een gedetailleerde uitleg.
-:::
+<Screenshot file="institution-administrators.png" alt="De pagina Beheerders van een organisatie, met per beheerder de rol en de datum waarop die toegevoegd werd" />
 
-Beheerders op organisatie-niveau kunnen toegang krijgen tot alle locaties onder de organisatie, zonder dat het nodig is om hen op elke locatie apart als beheerder toe te voegen.
+Beheerders van de organisatie hebben niet automatisch toegang tot alles. Wat ze mogen, hangt af van hun rol. Met **Locaties Beheren** of **Organisatiebeheerder** kunnen ze elke locatie onder de organisatie beheren, zonder dat ze op elke locatie apart toegevoegd moeten worden.
 
 ## Een beheerder toevoegen
 
-1. Open de toevoegactie rechtsboven.
-2. Zoek de persoon op de Blokmap-gebruikersnaam.
-3. Controleer het geselecteerde profiel.
-4. Ken een passende rol toe en bevestig de toevoeging.
+1. Klik rechtsboven op **Lid toevoegen**. Ondanks de naam voeg je hier een beheerder toe, geen [lid](../members).
+2. Zoek de persoon bij **Gebruikersnaam**, of typ de exacte gebruikersnaam.
+3. Kies een **Rol**.
+4. Klik op **Opslaan**.
+
+Je kan enkel rollen toekennen met rechten die je zelf ook hebt.
 
 Vraag de persoon om de gebruikersnaam op het eigen profiel te kopiëren wanneer zoeken geen resultaat geeft.
 
-## Rollen aanpassen en toegang intrekken
+## Rol wijzigen of toegang intrekken
 
-Gebruik het actiemenu bij de betreffende beheerder om de beschikbare rol- of verwijderactie te openen. Controleer bij het intrekken ook of de persoon nog rechtstreeks toegang heeft tot een afzonderlijke locatie.
+Open het actiemenu naast een beheerder en kies **Rol wijzigen** of **Verwijderen**.
 
-Je eigen rol moet wijzigingen aan het toegangsbeheer toelaten. Lees [Rollen en rechten](./roles) om bevoegdheden gericht toe te kennen.
+Heeft de persoon ook rechtstreeks toegang tot een locatie, dan blijft die toegang bestaan. Controleer dat bij de [beheerders van die locatie](/user/locations/access/).

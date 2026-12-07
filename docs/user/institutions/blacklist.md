@@ -1,14 +1,20 @@
 # Blacklist
 
-Open **Blacklist** onder **Toegangscontrole** op het organisatiedashboard om geblokkeerde profielen te beheren.
+Open **Blacklist** onder **Toegangscontrole** op het organisatiedashboard. Alleen een **Organisatiebeheerder** kan de blacklist van de organisatie beheren.
 
+Wie op de blacklist van de organisatie staat, kan niet meer reserveren op de locaties die onder je organisatie vallen. Wil je iemand maar op één locatie blokkeren, gebruik dan de [blacklist van die locatie](/user/locations/blacklist).
 
-::: tip :bulb: Zelfde werking als locatiebeheerders
-Het beheren van de blacklist op organisatieniveau werkt op dezelfde manier als het beheren van de blacklist op locatieniveau. Raadpleeg de [documentatie over locatie blacklist](../locations/blacklist.md) voor een gedetailleerde uitleg.
-:::
+<Screenshot file="institution-blacklist.png" alt="De blacklist van een organisatie, met een geblokkeerd profiel, de reden en het actiemenu" />
 
-Controleer bij een blokkering op organisatieniveau voor welke locaties die geldt. Gebruik de [Blacklist van een locatie](/user/locations/blacklist) wanneer je uitsluitend de toegang tot één specifieke locatie wil beheren.
+## Iemand blokkeren
 
-Klik op **Gebruiker Blokkeren**, zoek op **Gebruikersnaam** en vul indien gewenst een **Reden** in. Controleer de persoon en klik op **Opslaan**. Gebruik het actiemenu bij een bestaande blokkering om die op te heffen. Kijk bij het opheffen ook na of er nog een afzonderlijke locatieblokkering bestaat.
+1. Klik op **Gebruiker Blokkeren**.
+2. Zoek de persoon bij **Gebruikersnaam**.
+3. Vul eventueel een **Reden (optioneel)** in.
+4. Klik op **Opslaan**.
 
-Lidmaatschap, beheerdersrollen en blokkeringen worden afzonderlijk beheerd. Iemand als lid toevoegen maakt die persoon geen beheerder en heft een blokkering niet automatisch op.
+## Een blokkering opheffen
+
+Klik naast het profiel op de drie puntjes en kies **Opheffen**. Staat de persoon ook op de blacklist van een locatie, dan blijft die blokkering bestaan.
+
+Lidmaatschap, beheerdersrollen en blokkeringen staan los van elkaar. Iemand blokkeren verwijdert die persoon niet als lid of beheerder, en iemand als lid toevoegen heft een blokkering niet op.

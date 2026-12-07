@@ -1,26 +1,35 @@
-# Locaties beheren
+# Locaties
 
-Open **Locaties** op het organisatiedashboard. Gebruik de zoekbalk en statusfilter om een locatie terug te vinden. Het overzicht toont onder meer de naam, indiener en status. Onderaan kan je naar de volgende pagina met resultaten gaan.
+Open **Locaties** onder **Structuur** op het organisatiedashboard. Je ziet de locaties die onder je organisatie vallen, telkens met de **Naam**, wie ze indiende (**Ingediend door**) en de **Status**. De lijst toont 10 locaties per pagina.
 
-Open de beschikbare actie bij een locatie om naar het [locatiedashboard](/user/locations/) te gaan.
+Klik op een rij om het [locatiedashboard](/user/locations/) te openen.
 
-## Een locatie aanmaken
+<Screenshot file="institution-locations.png" alt="De pagina Locaties van een organisatie, met per locatie de naam, de indiener, de status en het actiemenu" />
 
-Klik op de plusknop rechtsboven. De locatie-wizard opent met de organisatie als context. Vul de gegevens in, controleer de gekozen organisatie en rond de wizard af. Lees [Locatie aanmaken](/user/locations/creating-location) voor de stappen.
+## Een locatie indienen
 
-## Een bestaande locatie koppelen
+Klik op **Locatie indienen**. De wizard opent met je organisatie al gekozen als locatiebeheerder. Lees [Locatie aanmaken](/user/locations/creating-location) voor de stappen.
 
-Het koppelen van een bestaande locatie gebeurt vanuit de instellingen van die locatie:
+Daarvoor heb je **Locaties Aanmaken** of **Locaties Beheren** nodig. Met een van die rechten wordt de locatie meteen goedgekeurd.
 
-1. Open het locatiedashboard.
-2. Kies **Instellingen → Locatiebeheerder**.
-3. Kies de organisatie of groep waaronder de locatie moet vallen.
-4. Controleer de keuze en bewaar de wijziging.
+## Een locatie goedkeuren of afkeuren
 
-![Locatiebeheerder wijzigen](/assets/location-parent.png)
+Iemand zonder die rechten kan ook een locatie onder je organisatie indienen. Die locatie krijgt de status **In afwachting** en is pas zichtbaar voor studenten als iemand van je organisatie ze goedkeurt. Daarvoor heb je **Locaties Beheren** nodig.
 
-Hiervoor heb je passende beheerdersrechten nodig. Als de gewenste organisatie niet beschikbaar is, laat dan je toegang controleren door een organisatiebeheerder.
+1. Open het actiemenu naast de locatie.
+2. Kies bij de status **Goedgekeurd** of **Afgewezen**.
+3. Kies je **Afgewezen**, dan opent het venster **Locatie afkeuren**. Vul eventueel een **Reden voor afkeuring (optioneel)** in en klik op **Afkeuren**. De indiener ziet die reden op het dashboard van de locatie.
 
-::: warning Gevolgen voor toegang
-Een wijziging van organisatie kan invloed hebben op de beheerders en toegangsvoorwaarden van een locatie. Controleer na de wijziging het toegangsbeheer en bestaande reservaties.
-:::
+Een goedgekeurde locatie is enkel zichtbaar als de zichtbaarheid aan staat in de [locatiegegevens](/user/locations/settings/general#zichtbaarheid).
+
+## Een locatie verwijderen
+
+Open het actiemenu naast de locatie en kies **Verwijderen**. Samen met de locatie worden ook alle afbeeldingen, reservaties, openingstijden en reviews verwijderd. Dat kan je niet ongedaan maken. Ook hiervoor heb je **Locaties Beheren** nodig.
+
+Wil je een locatie enkel tijdelijk verbergen, zet dan de zichtbaarheid uit in plaats van ze te verwijderen.
+
+In hetzelfde actiemenu brengen **Beheren** en **Reservaties** je naar het dashboard en de reservaties van de locatie.
+
+## Een bestaande locatie onder je organisatie brengen
+
+Een locatie die iemand op eigen naam indiende, kan later onder je organisatie gebracht worden. Dat gebeurt in de [locatiegegevens](/user/locations/settings/#locatiebeheerder), door iemand met het recht **Instellingen Beheren** op die locatie.

@@ -1,31 +1,42 @@
-# Enkele openingstijden
+# Openingsuren
 
-Via het locatie-dashboard beheer je eenvoudig de specifieke openingstijden via een kalender-interface.
+Openingsuren bepalen wanneer studenten op je locatie terechtkunnen. Elke openingstijd is ook een tijdslot dat studenten kunnen reserveren. Een openingstijd geldt voor de hele locatie, dus voor alle [zones](../zones) samen.
 
-![Afbeelding: Overzicht van de kalender](/assets/location-openings.png)
+Klik op **Openingsuren** in de balk bovenaan het dashboard. Daarvoor heb je het recht **Openingstijden Beheren** nodig. Je ziet een weekkalender met de openingstijden van die week.
 
-Openingsuren worden voortaan **per [zone](../zones.md)** beheerd. Indien de locatie met meerdere zones werkt, kan je daarom op deze pagina rechtsboven **de zone selecteren waarvoor je de openingstijden wil beheren**.
+<Screenshot file="location-openings-calendar.png" alt="De weekkalender met de openingstijden van een locatie" />
 
-![Zone selector voor openingstijden](/assets/location-openings-zone-selector.png)
+## Een openingstijd toevoegen
 
-Indien de locatie zonder **extra** zones werkt (enkel de standaardzone bestaat), wordt deze selector niet getoond.
+1. Klik in de kalender op de dag en het uur waarop de locatie opengaat. Het venster **Openingstijd Toevoegen** opent met die **Datum** en dat uur al ingevuld.
+2. Controleer **Van** en **Tot**. Je kiest uren per 5 minuten. **Tot** staat standaard 8 uur na **Van**.
+3. Wil je de dag opdelen in kortere tijdsloten, of dezelfde uren op andere dagen herhalen? Zie [Herhalen en opdelen](./repeating).
+4. Klik op **Toevoegen**.
 
-## Openingsuren toevoegen
+<Screenshot file="location-openings-add.png" alt="Het venster Openingstijd Toevoegen, met de datum, de uren en de opties Opdelen in tijdsloten en Herhaling inschakelen" />
 
-Je kunt een tijdslot in deze kalender aanklikken om het dialoogvenster te openen voor het aanmaken van een nieuwe openingstijd. In dit dialoogvenster wordt de starttijd van het slot waarop je hebt geklikt automatisch toegevoegd.
+Openingstijden mogen niet overlappen. Overlapt een nieuwe openingstijd met een bestaande, dan zegt Blokmap welke tijden botsen.
 
-Je kunt de volgende instellingen aanpassen:
+## Wanneer kan je erop reserveren?
 
-- **Dag, start- en eindtijd**
-- **Reservatieperiode**: stel in vanaf/tot **wanneer** mensen reservaties kunnen maken voor de openingstijd.
-- **Herhalingspatronen**: maak snel meerdere openingstijden aan in één keer, verder uitgelegd in [herhalende openingstijden](./repeating.md).
+Een nieuwe openingstijd is niet altijd meteen reserveerbaar. Dat hangt af van het [reservatievenster](../reservations/booking-window) en van de [zones](../zones) die op die dag reserveerbaar zijn.
 
-![Afbeelding: Dialoogvenster voor openingsuren](/assets/location-openings-dialog.png)
+Ga met je muis over het info-icoontje van een openingstijd. Daar zie je vanaf wanneer studenten erop kunnen reserveren, of waarom het niet kan, bijvoorbeeld omdat het tijdslot al voorbij of volzet is.
 
-::: tip Openingsuren en reservaties
-Een opening bepaalt wanneer een locatie gebruikt kan worden. Of een student moet reserveren, wordt [per zone](../zones) ingesteld. Controleer naast de openingsuren ook de capaciteit en reservatieperiode van de gewenste zone.
+## Een openingstijd wijzigen
+
+Klik op een openingstijd in de kalender. In het venster **Openingstijd Bewerken** pas je de **Datum**, **Van** en **Tot** aan. Klik op **Bijwerken**.
+
+Hoort de openingstijd bij een groep die je samen aanmaakte, lees dan eerst [Een groep wijzigen of verwijderen](./repeating#een-groep-wijzigen-of-verwijderen).
+
+## Een openingstijd verwijderen
+
+Klik op de openingstijd en klik op **Verwijderen**.
+
+::: danger Reservaties worden mee verwijderd
+Er komt geen bevestiging. De openingstijd wordt meteen verwijderd, samen met alle reservaties die studenten erop maakten. Zij krijgen daar geen bericht van. Verwittig studenten zelf als je een openingstijd met reservaties schrapt.
 :::
 
-## Openingsuren aanpassen of verwijderen
+## Openingstijden in het verleden
 
-Het verwijderen en aanpassen van een openingstijd kan eenvoudig gebeuren door in de kalender op een bestaande openingstijd te klikken. Hier kun je vervolgens de dag, uren en de beschikbare plaatsen bewerken.
+Openingstijden van vandaag of eerder kan je niet meer wijzigen of verwijderen. Probeer je het toch, dan zie je **Openingstijden in het verleden kunnen niet worden gewijzigd of verwijderd.**

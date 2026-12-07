@@ -1,22 +1,49 @@
-# Reservaties beheren
+# Reservaties
 
-Op het locatie-dashboard vind je het reservatie-overzicht. Hier kun je eenvoudig bijhouden wie er op een specifieke dag een reservatie heeft voor jouw locatie. Standaard toont dit overzicht de reservaties van vandaag, maar je kunt eenvoudig de kalender gebruiken om een andere dag te selecteren.
+Klik op **Reservaties** in de balk bovenaan het dashboard. Hier zie je per dag wie er gereserveerd heeft, en pas je reservaties aan. Daarvoor heb je het recht **Reservaties Beheren** nodig.
 
-![Reservatie-overzicht](/assets/location-reservations.png)
+Staat er **Niet reserveerbaar** op de kaart **Reservaties** in het overzicht, dan heeft je locatie geen reserveerbare [zone](../zones).
 
-Via dit overzicht kan je ook makkelijk aan de lijst van alle studenten die ooit een reservatie hebben gemaakt voor deze locatie.
+Bovenaan de pagina stel je met **Instellen** het [reservatievenster](./booking-window) in: wanneer studenten je openingstijden kunnen reserveren.
 
-## Statussen van een reservatie
+## Reservaties van een dag bekijken
 
-Controleer de actuele status in het overzicht. Een aanvraag kan eerst nog verwerkt worden; dat is nog geen goedgekeurde reservatie. Je kunt onder meer de volgende statussen tegenkomen:
+De maandkalender toont per dag hoeveel bevestigde reservaties er zijn. Klik op een dag om de lijst **Reservaties op** die dag te zien. Zoek iemand met het zoekveld: je kan zoeken op naam, gebruikersnaam of e-mailadres.
 
-- **Goedgekeurd**: De reservatie is geldig en bevestigd. De bezoeker wordt op de locatie verwacht.
-- **Afgewezen**: De persoon heeft geprobeerd een reservatie te maken, maar deze is niet doorgegaan. Dit kan gebeuren omdat er geen plaats meer beschikbaar is of omdat de aanvraag niet aan de voorwaarden voldoet (bv. de bezoeker staat op de [blacklist](../blacklist.md)).
-- **Aanwezig**: De bezoeker heeft zijn of haar aanwezigheid correct bevestigd op de locatie.
-- **Afwezig**: De bezoeker had in eerste instantie een goedgekeurde reservatie, maar is niet tijdig komen opdagen of heeft zijn aanwezigheid niet bevestigd.
+<Screenshot file="location-reservations-day.png" alt="De pagina Reservaties, met de maandkalender en daaronder de reservaties van de gekozen dag" />
 
-## Handmatig statussen aanpassen
+De lijst is per persoon gegroepeerd. Aansluitende tijdsloten van dezelfde persoon staan samen op één rij, met:
 
-Hoewel we bezoekers stimuleren om dit zoveel mogelijk zelf te doen (zie [Aanwezigheid via QR-codes](./qr-codes.md)), kun je als beheerder via het actie-menu (de dropdown aan de rechterkant van elke reservatie) de status van een reservatie handmatig bijwerken. Dit is in het bijzonder handig als je bijvoorbeeld zeker weet dat iemand er is en je de studenten handmatig op **Aanwezig** wilt zetten om de aanwezigheid handmatig te bevestigen.
+- **Tijdstip**: van wanneer tot wanneer;
+- **Aangemaakt op**: wanneer de student reserveerde;
+- **Zone / plaats**: de zone en, als die er is, het stoelnummer;
+- **Status**: zie hieronder. Hebben de tijdsloten in een rij niet allemaal dezelfde status, dan staat er **Statussen**.
 
-![Acties op reservaties](/assets/location-reservations-actions.png)
+## Statussen
+
+| Status | Betekenis |
+| --- | --- |
+| **Wachtend** | Blokmap zoekt nog een plaats. Dat duurt meestal maar enkele seconden. |
+| **Wachtzaal** | De student reserveerde tijdens de [wachtzaal](./booking-window#de-wachtzaal). De plaatsen worden verloot zodra de openingstijden vrijkomen. |
+| **Bevestigd** | De student heeft een plaats. |
+| **Afgewezen** | Er was geen plaats meer, of een beheerder wees de reservatie af. |
+| **Aanwezig** | De student checkte in, of een beheerder zette de reservatie op aanwezig. |
+| **Afwezig** | De student checkte niet in tijdens de check-inperiode, of een beheerder zette de reservatie op afwezig. |
+
+Een reservatie wordt enkel vanzelf **Afwezig** in een zone met [check-in via QR-code](./qr-codes). In andere zones blijft een reservatie **Bevestigd**, tenzij je de status zelf aanpast.
+
+Iemand op de [blacklist](../blacklist) kan niet reserveren. Zo'n poging verschijnt niet in de lijst.
+
+## Een reservatie aanpassen
+
+1. Klik op de drie puntjes rechts op de rij. Een venster toont de reservaties van die persoon op die dag.
+2. Open het menu naast een blok en kies bij **Status wijzigen** een nieuwe status: **Bevestigd**, **Afgewezen**, **Afwezig** of **Aanwezig**. Of kies **Verwijderen**.
+3. Wil je maar één tijdslot uit een blok aanpassen, klik dan op het aantal tijdssloten onder het blok. Elk tijdslot krijgt dan een eigen menu.
+
+<Screenshot file="location-reservations-manage.png" alt="Het venster om de reservaties van één persoon te beheren, met per blok de status en het menu Status wijzigen" />
+
+Verwijderen gebeurt zonder bevestiging. De plaats komt meteen vrij voor iemand anders.
+
+Iemand handmatig inchecken doe je door de status op **Aanwezig** te zetten. Doe dat enkel als je zeker weet dat de persoon er is.
+
+Een reservatie maken voor iemand anders kan niet. Vraag de student om zelf te reserveren.

@@ -1,13 +1,27 @@
 # Blacklist
 
-Open **Blacklist** onder **Configuratie** op het locatiedashboard. Hier beheer je geblokkeerde profielen voor de locatie.
+Wie op de blacklist van je locatie staat, kan er niet meer reserveren. Klik op **Blacklist** in de balk bovenaan het dashboard. Daarvoor heb je het recht **Reservaties Beheren** nodig.
 
-![Locatie blacklist](/assets/location-blacklist.png)
+<Screenshot file="location-blacklist-overview.png" alt="De blacklist van een locatie, met per geblokkeerd profiel de reden, de datum en het actiemenu" />
 
-Zoek het betreffende profiel en bekijk de beschikbare acties. Controleer bij het toevoegen of aanpassen van een blokkering zorgvuldig de geselecteerde persoon en optionele reden voordat je bevestigt.
 
-![Iemand blacklisten](/assets/location-blacklist-add.png)
+## Iemand blokkeren
 
-Een blokkering op organisatieniveau heeft een andere reikwijdte dan een blokkering voor één locatie. Controleer daarom ook de [Blacklist van de organisatie](/user/institutions/blacklist) als de locatie onder een organisatie valt.
+1. Klik op **Gebruiker Blokkeren**.
+2. Zoek de persoon bij **Gebruikersnaam** en kies het juiste profiel uit de resultaten.
+3. Vul eventueel een **Reden (optioneel)** in, van maximaal 500 tekens.
+4. Klik op **Opslaan**.
 
-Beheerdersrechten zijn vereist om blokkeringen te wijzigen. Stem een blokkering af op het toegangsbeleid van je organisatie.
+Vanaf dan kan de persoon geen nieuwe reservaties en reviews meer maken op je locatie. Reservaties die al bestonden, blijven staan. Verwijder die zelf via [Reservaties](./reservations/#een-reservatie-aanpassen) als dat nodig is.
+
+Reserveert iemand samen met [study buddies](/user/students/study-buddies) en staat een van hen op de blacklist, dan wordt de hele groepsreservatie geweigerd.
+
+## Een blokkering opheffen
+
+Klik naast het profiel op de drie puntjes en kies **Opheffen**. De persoon kan meteen weer reserveren. Een reden aanpassen kan niet: hef de blokkering op en voeg de persoon opnieuw toe.
+
+## Blacklist van de organisatie
+
+Valt je locatie onder een organisatie, dan geldt ook de [blacklist van die organisatie](/user/institutions/blacklist). Wie daarop staat, kan op geen enkele locatie van de organisatie reserveren, ook niet op de jouwe. Die personen staan niet in jouw lijst.
+
+Heb je in die organisatie het recht **Organisatiebeheerder**, dan zie je onder de lijst **Ook via … kunnen mensen geblokkeerd zijn.**
