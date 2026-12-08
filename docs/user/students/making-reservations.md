@@ -89,7 +89,7 @@ Een reservatie annuleren kan tot het einde van het tijdsblok, ook als het al beg
 
 ## Voorkeur voor een zone
 
-Heeft de locatie meerdere zones, dan vraagt Blokmap na **Bevestigen**: **Voorkeur voor een zone?**
+Heeft de locatie meerdere zones, dan vraagt dan vraagt Blokmap eerst of je een voorkeur voor een zone hebt.
 
 - Kies **Elke zone is goed** om meteen te reserveren. Je krijgt een plaats in eender welke zone.
 - Kies **Zones kiezen** om aan te geven waar je het liefst zit.
