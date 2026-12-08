@@ -41,6 +41,6 @@ Klik op **Preview** om de publieke pagina van je locatie te openen, met de besch
 
 ## Een locatie verwijderen
 
-Dat kan niet vanaf het locatiedashboard. Valt de locatie onder een organisatie, dan kan een beheerder van die organisatie met **Locaties Beheren** ze verwijderen via [Locaties](/user/institutions/locations#een-locatie-verwijderen). Beheer je de locatie zelf, neem dan contact op met [contact@blokmap.com](mailto:contact@blokmap.com).
+Dat kan niet vanaf het locatiedashboard. Valt de locatie onder een organisatie, dan kan een beheerder van die organisatie met **Locaties Beheren** ze verwijderen via [Locaties](/user/institutions/locations#een-locatie-verwijderen). Beheer je de locatie zelf.
 
-Wil je de locatie enkel tijdelijk verbergen, zet dan de zichtbaarheid uit.
+Wil je de locatie enkel tijdelijk verbergen, kan je de zichtbaarheid uitzetten.

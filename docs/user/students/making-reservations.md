@@ -107,6 +107,19 @@ Klik op **Bevestigen** om te reserveren.
 
 Blokmap zoekt eerst een plaats in je eerste keuze, dan in je tweede, enzovoort. Is er in geen enkele gekozen zone nog plaats, dan krijg je een plaats in een andere zone. Lees ook [hoe Blokmap je plaats kiest](#hoe-blokmap-je-plaats-kiest).
 
+::: warning Een voorkeur is geen garantie
+Met een voorkeur reserveer je geen zone. Je geeft enkel aan waar je het liefst zit. Op een drukke locatie willen vaak meer studenten dezelfde zones dan er plaatsen zijn. Wie daar geen plaats meer vindt, kan in een andere zone terechtkomen.
+:::
+
+::: tip Kies meerdere zones
+Hoe meer zones je aanduidt, hoe groter de kans dat je in een ervan terechtkomt. Kies je maar één zone en is die vol, dan krijg je een plaats in eender welke andere zone, ook een waar je helemaal niet wou zitten.
+
+Bedenk daarom eerst wat je echt belangrijk vindt, en duid dan alle zones aan die daaraan voldoen, je favoriet eerst:
+
+- **Je wil aan een raam zitten?** Duid alle tafels aan het raam aan, in de volgorde waarin je ze verkiest.
+- **Je wil op de eerste verdieping zitten?** Duid de tafels op die verdieping aan.
+:::
+
 Je voorkeur wordt per locatie onthouden in je browser. Reserveer je later opnieuw op dezelfde locatie, dan zie je je vorige keuze terug. Kies **Bevestigen** om die te houden of **Aanpassen** om ze te wijzigen. Op een ander toestel of in een andere browser begin je opnieuw zonder voorkeur.
 
 ::: tip Samen zitten

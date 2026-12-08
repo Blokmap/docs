@@ -40,6 +40,10 @@ Je reserveert van 9:00 tot 12:00 en van 13:30 tot 18:00, met een middagpauze ert
 
 Heb je later die dag nog een blok op dezelfde locatie, dan meldt de pagina dat na het inchecken. Scan voor dat blok opnieuw zodra de check-inperiode ervan begint. Scan je terwijl je al ingecheckt bent, dan zie je **Je bent al ingecheckt** en hoef je niets meer te doen.
 
+### Wat als ik geen smartphone heb?
+
+Vraag bij aankomst een verantwoordelijke van de locatie om je manueel in te checken. Die zet je reservatie dan zelf op **Aanwezig**.
+
 ## Je zitplaats vinden
 
 Hoe je je plek vindt, hangt af van de [instellingen van de zone](./making-reservations#zones-en-zitplaatsen):

@@ -8,7 +8,7 @@ Klik op **Zones** in de balk bovenaan het dashboard, of op de kaart **Zones & Re
 
 ## Hoe studenten een plaats krijgen
 
-Een student reserveert een tijdslot op de locatie, niet in een bepaalde zone. Blokmap zoekt een vrije plaats in een reserveerbare zone. De student kan aangeven in welke zones die het liefst zit, en study buddies die samen reserveren, komen in dezelfde zone terecht zolang er plaats is. Lees [Hoe Blokmap je plaats kiest](/user/students/making-reservations#hoe-blokmap-je-plaats-kiest) in de studentenhandleiding.
+Een student reserveert een tijdslot op de locatie, niet in een bepaalde zone. Blokmap zoekt een vrije plaats in een reserveerbare zone. De student kan aangeven in welke zones die het liefst zit. Dat is geen garantie: zijn die zones vol, dan komt de student in een andere zone terecht. Study buddies die samen reserveren, zitten in dezelfde zone zolang er plaats is. Lees [Hoe Blokmap je plaats kiest](/user/students/making-reservations#hoe-blokmap-je-plaats-kiest) in de studentenhandleiding.
 
 Plaatsen in een zone die niet reserveerbaar is, zien studenten als plaatsen **Zonder reservatie**: daar kan je gewoon binnenlopen.
 

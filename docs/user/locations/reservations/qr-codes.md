@@ -51,6 +51,14 @@ Elke pagina van de PDF is één label. Druk af met het labelformaat als papierfo
 
 De student scant de code met de camera-app op een smartphone of via **Open scanner** op het Blokmap-profiel. De student moet de check-in afronden en de succesmelding controleren. Een student checkt één keer in per reeks aansluitende reservaties: die ene check-in bevestigt ook de reservaties die er zonder gat op volgen. Na een onderbreking (bijvoorbeeld een middagpauze) checkt de student opnieuw in bij het begin van de volgende reeks. Zie de [studentengids voor check-in](/user/students/checking-in).
 
+### Wat als een student geen smartphone heeft?
+
+Zonder smartphone kan een student de QR-code niet scannen. De student vraagt dan bij aankomst aan een verantwoordelijke ter plekke om manueel in te checken. Dat doe je op de pagina [Reservaties](./):
+
+1. Klik in de maandkalender op de dag van vandaag.
+2. Zoek de student in de lijst **Reservaties op** die dag.
+3. Klik op de drie puntjes rechts op de rij en zet het blok bij **Status wijzigen** op **Aanwezig** (zie [Een reservatie aanpassen](./#een-reservatie-aanpassen)).
+
 ## Als inchecken niet lukt
 
 Controleer of de student een reservatie heeft voor vandaag, of de check-inperiode al begonnen is, en of de code aan de ingang nog geldig is. Lukt het niet, zet de reservatie dan zelf op **Aanwezig** via [Reservaties](./#een-reservatie-aanpassen). Doe dat enkel als je zeker weet dat de student er is.

@@ -22,4 +22,4 @@ Een lid verwijderen kan je niet zelf. Wil je iemand de toegang tot de locaties v
 
 ## Plaatsen voor leden
 
-Blokmap kan per zone een deel van de plaatsen voorbehouden voor leden van je organisatie. Die plaatsen kunnen alleen leden reserveren. Dit stel je niet zelf in: neem contact op via [contact@blokmap.com](mailto:contact@blokmap.com) als je dat wil.
+Blokmap kan per zone een deel van de plaatsen voorbehouden voor leden van je organisatie. Die plaatsen kunnen alleen leden reserveren. Dit kan je voorlopig niet zelf instellen: neem gerust contact met ons op.

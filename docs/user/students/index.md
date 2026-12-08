@@ -6,7 +6,7 @@ Blokmap is een initiatief van (ex-)studenten, in samenwerking met hogeronderwijs
 
 <PartnerCarousel />
 
-Op deze website lees je hoe je het platform gebruikt en vind je antwoorden op veelgestelde vragen. Staat je vraag er niet tussen, of heb je feedback? Stuur ons gerust een mailtje op [contact@blokmap.com](mailto:contact@blokmap.com), we lezen alles!
+Op deze website lees je hoe je het platform gebruikt en vind je antwoorden op veelgestelde vragen.
 
 ## Inloggen
 
