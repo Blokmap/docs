@@ -48,6 +48,8 @@ Een afgewezen reservatie kan je opnieuw proberen zolang het tijdsblok niet voorb
 - **Er is weer plaats van … tot ….** Er is maar voor een deel van het blok plaats. Met de knop **Reserveer …–…** reserveer je dat deel.
 - **Deze tijdsslots zijn volzet.** Er is nog geen plaats vrijgekomen. Probeer het later opnieuw.
 
+<Screenshot file="post-reservation-retrial.png" alt="Opnieuw proberen" />
+
 In de [reservatiekalender](./making-reservations#reservatiekalender-openen) staat bij afgewezen reservaties, en bij reservaties waarvoor je niet op tijd ingecheckt hebt, een rond pijltje. Daarmee probeer je ze opnieuw.
 
 ## Annuleren
